@@ -350,3 +350,40 @@ p {
   color: #333333;
   font-style: normal;
 }
+
+@media (max-width: 1254px){
+    h4{
+      font-size: 15px;
+    }
+    h1{
+      font-size: 24px;
+    }
+    h2{
+      font-size:26px;
+    }
+    h3{
+          font-size: 25px;
+
+    }
+  }
+
+  .inj-swiper .swiper-pagination { bottom: -7px !important; }
+  .inj-swiper .swiper-pagination-bullet { width: 10px; height: 3px; border-radius: 2px; background: #cfcfcf; opacity: 1; margin: 0 2px !important; }
+  .inj-swiper .swiper-pagination-bullet-active { background: #B5D214; width: 16px; }
+
+  /* Card scroller buttons: Swiper adds this class at the first/last card */
+  .casesPrev.swiper-button-disabled,
+  .casesNext.swiper-button-disabled { opacity: .35; pointer-events: none; }
+
+  /* Swiper hides its buttons when every card already fits (desktop). Keep them visible. */
+  .casesPrev.swiper-button-lock,
+  .casesNext.swiper-button-lock { display: flex; }
+ .acc-panel { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .9s cubic-bezier(.4, 0, .2, 1); }
+ .acc-item.is-open .acc-panel { grid-template-rows: 1fr; }
+    .acc-panel > div { overflow: hidden; }
+    .acc-panel p { opacity: 0; transform: translateY(-6px); transition: opacity .9s ease, transform .9s ease; }
+    .acc-item.is-open .acc-panel p { opacity: 1; transform: translateY(0); }
+   .acc-img { transition: opacity .4s ease, transform .6s ease; }
+.acc-img.is-changing { opacity: .6; transform: scale(1.05); }
+    @media (prefers-reduced-motion: reduce) { .acc-panel { transition: none; } }
+    

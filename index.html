@@ -99,359 +99,350 @@
   </header>
 
 
-  <!-- BANNER -->
-  <section class="w-full overflow-hidden">
-    <img
-      src="./src/images/Rectangle 1676.jpg"
-      alt="VCare banner"
-      class="block h-auto w-full object-cover"
-    />
-  </section>
+ 
+<!-- Responsive Banner Carousel -->
+<section class="w-full overflow-hidden">
+  <div class="swiper bannerSwiper relative w-full">
+    <div class="swiper-wrapper">
+
+      <!-- Banner 1 -->
+      <div class="swiper-slide">
+        <picture>
+          <source
+            media="(max-width: 767px)"
+            srcset="./src/images/Injectablesbotoxbannermob.webp"
+          />
+
+          <img
+            src="./src/images/Injectablesbotoxbanner.webp"
+            alt="VCare banner"
+            class="block h-auto w-full object-cover"
+          />
+        </picture>
+      </div>
+
+      <!-- Banner 2 -->
+      <div class="swiper-slide">
+        <picture>
+          <source
+            media="(max-width: 767px)"
+            srcset="./src/images/Injectablesbotoxbannermob.webp"
+          />
+
+          <img
+            src="./src/images/Injectablesbotoxbanner.webp"
+            alt="VCare banner"
+            class="block h-auto w-full object-cover"
+          />
+        </picture>
+      </div>
+
+      <!-- Banner 3 -->
+      <div class="swiper-slide">
+        <picture>
+          <source
+            media="(max-width: 767px)"
+            srcset="./src/images/Injectablesbotoxbannermob.webp"
+          />
+
+          <img
+            src="./src/images/Injectablesbotoxbanner.webp"
+            alt="VCare banner"
+            class="block h-auto w-full object-cover"
+          />
+        </picture>
+      </div>
+
+    </div>
+
+    <!-- Left Arrow -->
+    <button
+      type="button"
+      class="bannerPrev absolute left-3 top-1/2 z-20 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full bg-white/90 shadow-md transition hover:bg-white md:left-6 md:h-11 md:w-11"
+      aria-label="Previous banner"
+    >
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        class="h-5 w-5 text-[#062C65]"
+      >
+        <path d="M15 18l-6-6 6-6"/>
+      </svg>
+    </button>
+
+    <!-- Right Arrow -->
+    <button
+      type="button"
+      class="bannerNext absolute right-3 top-1/2 z-20 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full bg-white/90 shadow-md transition hover:bg-white md:right-6 md:h-11 md:w-11"
+      aria-label="Next banner"
+    >
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        class="h-5 w-5 text-[#062C65]"
+      >
+        <path d="M9 18l6-6-6-6"/>
+      </svg>
+    </button>
+
+    <!-- Pagination -->
+    <div class="bannerPagination absolute bottom-3 left-0 z-10 flex w-full justify-center"></div>
+
+  </div>
+</section>
 
 
   <!-- =====================================================
-       INJECTABLES SECTION
-  ====================================================== -->
+     INJECTABLES SECTION
+====================================================== -->
+<section id="injectables" class="overflow-hidden py-10 sm:py-14 bg-[#F3F7FC]">
+  <div class="mx-auto max-w-[1440px] px-4 sm:px-8 lg:px-16">
 
-  <section id="injectables" class="overflow-hidden py-10 sm:py-14 bg-[#F3F7FC]">
-    <div class="mx-auto max-w-[1440px] px-4 sm:px-8 lg:px-16">
+    <h2 class="mb-8 text-center text-3xl font-medium text-[#003B8B] sm:text-4xl">
+      Injectables
+    </h2>
 
-      <h2 class="mb-8 text-center text-3xl font-medium text-[#003B8B] sm:text-4xl">
-        Injectables
-      </h2>
+    <!-- INJECTABLES SWIPER -->
+    <div class="cards-swiper swiper w-full overflow-hidden pb-2">
+      <div class="swiper-wrapper">
 
-      <!-- INJECTABLES SWIPER -->
-      <div class="cards-swiper swiper w-full overflow-hidden pb-2">
-        <div class="swiper-wrapper">
+        <!-- BOTOX CARD -->
+        <article class="swiper-slide !flex !h-auto flex-col rounded-lg bg-white p-3 shadow-sm">
 
-          <!-- BOTOX CARD -->
-          <article class="swiper-slide !flex !h-auto flex-col rounded-lg bg-white p-3 shadow-sm">
-
-            <div class="inj-swiper swiper relative aspect-[491/334] w-full overflow-hidden rounded-md bg-[#f1e6e6]">
-              <div class="swiper-wrapper">
-                <div class="swiper-slide">
-                  <img src="./src/images/Forehead Line Correction_botox-01.webp" alt="Botox" loading="lazy" class="h-full w-full object-cover" />
-                </div>
-                <div class="swiper-slide">
-                  <img src="./src/images/Crow’s Feet Reduction_botox-02.webp" alt="Botox" loading="lazy" class="h-full w-full object-cover" />
-                </div>
-                <div class="swiper-slide">
-                  <img src="./src/images/Frown Line Correction_botox-03.webp" alt="Botox" loading="lazy" class="h-full w-full object-cover" />
-                </div>
-                <div class="swiper-slide">
-                  <img src="./src/images/Neck Wrinkle Reduction_botox-04.webp" alt="Botox" loading="lazy" class="h-full w-full object-cover" />
-                </div>
-                 <div class="swiper-slide">
-                  <img src="./src/images/Jawline Slimming_botox-05.webp" alt="Botox" loading="lazy" class="h-full w-full object-cover" />
-                </div>
-                 <div class="swiper-slide">
-                  <img src="./src/images/Underarm Sweating Control_botox-06.webp" alt="Botox" loading="lazy" class="h-full w-full object-cover" />
-                </div>
-              </div>
-
-              <button type="button" aria-label="Previous image"
-                class="inj-prev absolute left-2 top-1/2 z-10 grid h-6 w-6 -translate-y-1/2 place-items-center rounded-full border border-slate-500 bg-white/60 text-slate-700 transition hover:bg-white">
-                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M15 6l-6 6 6 6"/>
-                </svg>
-              </button>
-
-              <button type="button" aria-label="Next image"
-                class="inj-next absolute right-2 top-1/2 z-10 grid h-6 w-6 -translate-y-1/2 place-items-center rounded-full border border-slate-500 bg-white/60 text-slate-700 transition hover:bg-white">
-                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M9 6l6 6-6 6"/>
-                </svg>
-              </button>
-
-              <div class="swiper-pagination"></div>
+          <div class="inj-swiper swiper relative aspect-[491/334] w-full overflow-hidden rounded-md bg-[#f1e6e6]">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide"><img src="./src/images/Forehead Line Correction_botox-01.webp" alt="Botox" loading="lazy" class="h-full w-full object-cover" /></div>
+              <div class="swiper-slide"><img src="./src/images/Crow’s Feet Reduction_botox-02.webp" alt="Botox" loading="lazy" class="h-full w-full object-cover" /></div>
+              <div class="swiper-slide"><img src="./src/images/Frown Line Correction_botox-03.webp" alt="Botox" loading="lazy" class="h-full w-full object-cover" /></div>
+              <div class="swiper-slide"><img src="./src/images/Neck Wrinkle Reduction_botox-04.webp" alt="Botox" loading="lazy" class="h-full w-full object-cover" /></div>
+              <div class="swiper-slide"><img src="./src/images/Jawline Slimming_botox-05.webp" alt="Botox" loading="lazy" class="h-full w-full object-cover" /></div>
+              <div class="swiper-slide"><img src="./src/images/Underarm Sweating Control_botox-06.webp" alt="Botox" loading="lazy" class="h-full w-full object-cover" /></div>
             </div>
 
-            <div class="flex flex-1 flex-col px-1 pt-5">
-              <h3 class="text-xl font-medium text-[#003B8B] !text-start">Botox</h3>
+            <button type="button" aria-label="Previous image"
+              class="inj-prev absolute left-2 top-1/2 z-10 grid h-6 w-6 -translate-y-1/2 place-items-center rounded-full border border-slate-500 bg-white/60 text-slate-700 transition hover:bg-white">
+              <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>
+            </button>
+            <button type="button" aria-label="Next image"
+              class="inj-next absolute right-2 top-1/2 z-10 grid h-6 w-6 -translate-y-1/2 place-items-center rounded-full border border-slate-500 bg-white/60 text-slate-700 transition hover:bg-white">
+              <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+            </button>
 
-              <p class="mt-2 text-[11px] uppercase tracking-wide text-slate-500">
-                Smoother, fresher, natural-looking
-              </p>
+            <div class="swiper-pagination"></div>
+          </div>
 
-              <ul class="mt-4 flex-1 space-y-3 text-[13px] leading-[1.55] text-slate-700">
-                <li class="relative pl-4 before:absolute before:left-0 before:top-[7px] before:h-1.5 before:w-1.5 before:bg-[#B5D214]">
-                  At VCare Hair & Skin Clinics, Botox treatments are guided by experienced aesthetic doctors who combine clinical expertise with a detailed understanding of facial anatomy, muscle movement and advanced injection techniques.
-                </li>
+          <div class="flex flex-1 flex-col px-1 pt-5">
+            <h3 class="text-xl font-medium text-[#003B8B] !text-start">Botox</h3>
 
-                <li class="relative pl-4 before:absolute before:left-0 before:top-[7px] before:h-1.5 before:w-1.5 before:bg-[#B5D214]">
-                 Every treatment begins with a personalised facial assessment to understand your expression patterns, visible ageing concerns and aesthetic goals. Based on this evaluation, our doctors carefully plan the injection sites, dosage and treatment approach to help soften forehead lines, frown lines and crow's feet.
-                </li>
+            <p class="text-sm leading-6 text-gray-600">Smoother, fresher, natural-looking</p>
 
-                <li class="relative pl-4 before:absolute before:left-0 before:top-[7px] before:h-1.5 before:w-1.5 before:bg-[#B5D214]">
-                  With expert-led procedures, well-equipped clinical settings and careful administration, VCare focuses on achieving subtle, natural-looking enhancements while preserving your unique facial expressions.
-                </li>
-              </ul>
+            <ul class="readmore-list mt-4 flex-1 space-y-3 text-[13px] leading-[1.55] text-slate-700">
+              <li class="relative pl-4 before:absolute before:left-0 before:top-[7px] before:h-1.5 before:w-1.5 before:bg-[#B5D214]">
+                At VCare Hair & Skin Clinics, Botox treatments are guided by experienced aesthetic doctors who combine clinical expertise with a detailed understanding of facial anatomy, muscle movement and advanced injection techniques.
+              </li>
+              <li class="relative pl-4 before:absolute before:left-0 before:top-[7px] before:h-1.5 before:w-1.5 before:bg-[#B5D214]">
+                Every treatment begins with a personalised facial assessment to understand your expression patterns, visible ageing concerns and aesthetic goals. Based on this evaluation, our doctors carefully plan the injection sites, dosage and treatment approach to help soften forehead lines, frown lines and crow's feet.
+              </li>
+              <li class="relative pl-4 before:absolute before:left-0 before:top-[7px] before:h-1.5 before:w-1.5 before:bg-[#B5D214]">
+                With expert-led procedures, well-equipped clinical settings and careful administration, VCare focuses on achieving subtle, natural-looking enhancements while preserving your unique facial expressions.
+              </li>
+            </ul>
 
-              <div class="mt-6 flex flex-col gap-3 sm:flex-row">
-                <a href="#book" class="flex flex-1 items-center justify-center gap-2 rounded-md bg-[#003B8B] px-3 py-3 text-xs text-white transition-colors hover:bg-[#062C65]">
-                  Book Your Consultation
-                </a>
-
-                <a href="tel:+910000000000" class="flex flex-1 items-center justify-center gap-2 rounded-md border border-[#b9d84a] px-3 py-3 text-xs text-[#003B8B] transition-colors hover:bg-[#b9d84a]/10">
-                  Connect With Us
-                </a>
-              </div>
+            <div class="mt-6 flex flex-col gap-3 sm:flex-row">
+              <a href="#book" class="flex flex-1 items-center justify-center gap-2 rounded-md bg-[#003B8B] px-3 py-3 text-xs text-white transition-colors hover:bg-[#062C65]">Book Your Consultation</a>
+              <a href="tel:+910000000000" class="flex flex-1 items-center justify-center gap-2 rounded-md border border-[#b9d84a] px-3 py-3 text-xs text-[#003B8B] transition-colors hover:bg-[#b9d84a]/10">Connect With Us</a>
             </div>
-          </article>
+          </div>
+        </article>
 
 
-          <!-- DERMAL FILLERS CARD -->
-          <article class="swiper-slide !flex !h-auto flex-col rounded-lg bg-white p-3 shadow-sm">
+        <!-- DERMAL FILLERS CARD -->
+        <article class="swiper-slide !flex !h-auto flex-col rounded-lg bg-white p-3 shadow-sm">
 
-            <div class="inj-swiper swiper relative aspect-[491/334] w-full overflow-hidden rounded-md bg-[#f1e6e6]">
-              <div class="swiper-wrapper">
-                <div class="swiper-slide">
-                  <img src="./src/images/Cheek Enhancement_fillers-01.webp" alt="Dermal Fillers" loading="lazy" class="h-full w-full object-cover" />
-                </div>
-                <div class="swiper-slide">
-                  <img src="./src/images/Midface Volume Enhancement_fillers-02.webp" alt="Dermal Fillers" loading="lazy" class="h-full w-full object-cover" />
-                </div>
-                <div class="swiper-slide">
-                  <img src="./src/images/Nasolabial Folds_fillers-03.webp" alt="Dermal Fillers" loading="lazy" class="h-full w-full object-cover" />
-                </div>
-                <div class="swiper-slide">
-                  <img src="./src/images/Under-Eye Volume_Restoration_fillers-04.webp" alt="Dermal Fillers" loading="lazy" class="h-full w-full object-cover" />
-                </div>
-                 <div class="swiper-slide">
-                  <img src="./src/images/Lip Augmentation_fillers-05.webp" alt="Dermal Fillers" loading="lazy" class="h-full w-full object-cover" />
-                </div>
-                 <div class="swiper-slide">
-                  <img src="./src/images/Marionetta line_fillers-06.webp" alt="Dermal Fillers" loading="lazy" class="h-full w-full object-cover" />
-                </div>
-              </div>
-
-              <button type="button" aria-label="Previous image"
-                class="inj-prev absolute left-2 top-1/2 z-10 grid h-6 w-6 -translate-y-1/2 place-items-center rounded-full border border-slate-500 bg-white/60 text-slate-700 transition hover:bg-white">
-                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M15 6l-6 6 6 6"/>
-                </svg>
-              </button>
-
-              <button type="button" aria-label="Next image"
-                class="inj-next absolute right-2 top-1/2 z-10 grid h-6 w-6 -translate-y-1/2 place-items-center rounded-full border border-slate-500 bg-white/60 text-slate-700 transition hover:bg-white">
-                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M9 6l6 6-6 6"/>
-                </svg>
-              </button>
-
-              <div class="swiper-pagination"></div>
+          <div class="inj-swiper swiper relative aspect-[491/334] w-full overflow-hidden rounded-md bg-[#f1e6e6]">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide"><img src="./src/images/Cheek Enhancement_fillers-01.webp" alt="Dermal Fillers" loading="lazy" class="h-full w-full object-cover" /></div>
+              <div class="swiper-slide"><img src="./src/images/Midface Volume Enhancement_fillers-02.webp" alt="Dermal Fillers" loading="lazy" class="h-full w-full object-cover" /></div>
+              <div class="swiper-slide"><img src="./src/images/Nasolabial Folds_fillers-03.webp" alt="Dermal Fillers" loading="lazy" class="h-full w-full object-cover" /></div>
+              <div class="swiper-slide"><img src="./src/images/Under-Eye Volume_Restoration_fillers-04.webp" alt="Dermal Fillers" loading="lazy" class="h-full w-full object-cover" /></div>
+              <div class="swiper-slide"><img src="./src/images/Lip Augmentation_fillers-05.webp" alt="Dermal Fillers" loading="lazy" class="h-full w-full object-cover" /></div>
+              <div class="swiper-slide"><img src="./src/images/Marionetta line_fillers-06.webp" alt="Dermal Fillers" loading="lazy" class="h-full w-full object-cover" /></div>
             </div>
 
-            <div class="flex flex-1 flex-col px-1 pt-5">
-              <h3 class="text-xl font-medium text-[#003B8B] !text-start">Dermal Fillers</h3>
+            <button type="button" aria-label="Previous image"
+              class="inj-prev absolute left-2 top-1/2 z-10 grid h-6 w-6 -translate-y-1/2 place-items-center rounded-full border border-slate-500 bg-white/60 text-slate-700 transition hover:bg-white">
+              <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>
+            </button>
+            <button type="button" aria-label="Next image"
+              class="inj-next absolute right-2 top-1/2 z-10 grid h-6 w-6 -translate-y-1/2 place-items-center rounded-full border border-slate-500 bg-white/60 text-slate-700 transition hover:bg-white">
+              <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+            </button>
 
-              <p class="mt-2 text-[11px] uppercase tracking-wide text-slate-500">
-                Define, restore, enhance
-              </p>
+            <div class="swiper-pagination"></div>
+          </div>
 
-              <ul class="mt-4 flex-1 space-y-3 text-[13px] leading-[1.55] text-slate-700">
-                <li class="relative pl-4 before:absolute before:left-0 before:top-[7px] before:h-1.5 before:w-1.5 before:bg-[#B5D214]">
-                 At VCare Hair & Skin Clinics, dermal filler treatments are guided by experienced aesthetic doctors with an understanding of facial anatomy, facial proportions and advanced injection techniques.
-                </li>
+          <div class="flex flex-1 flex-col px-1 pt-5">
+            <h3 class="text-xl font-medium text-[#003B8B] !text-start">Dermal Fillers</h3>
 
-                <li class="relative pl-4 before:absolute before:left-0 before:top-[7px] before:h-1.5 before:w-1.5 before:bg-[#B5D214]">
-                 Every treatment begins with a detailed facial assessment, where our doctors evaluate volume loss, facial contours, skin condition and individual aesthetic goals. Based on this assessment, they carefully select suitable filler formulations, injection points and treatment volumes to create a personalised plan.
-                </li>
+            <p class="text-sm leading-6 text-gray-600">Define, restore, enhance</p>
 
-                <li class="relative pl-4 before:absolute before:left-0 before:top-[7px] before:h-1.5 before:w-1.5 before:bg-[#B5D214]">
-                 With a focus on clinical expertise, precise filler placement and carefully planned facial enhancements, VCare hair and skin clinics aims to restore lost volume, enhance facial contours and achieve balanced, natural-looking results.
-                </li>
-              </ul>
+            <ul class="readmore-list mt-4 flex-1 space-y-3 text-[13px] leading-[1.55] text-slate-700">
+              <li class="relative pl-4 before:absolute before:left-0 before:top-[7px] before:h-1.5 before:w-1.5 before:bg-[#B5D214]">
+                At VCare Hair & Skin Clinics, dermal filler treatments are guided by experienced aesthetic doctors with an understanding of facial anatomy, facial proportions and advanced injection techniques.
+              </li>
+              <li class="relative pl-4 before:absolute before:left-0 before:top-[7px] before:h-1.5 before:w-1.5 before:bg-[#B5D214]">
+                Every treatment begins with a detailed facial assessment, where our doctors evaluate volume loss, facial contours, skin condition and individual aesthetic goals. Based on this assessment, they carefully select suitable filler formulations, injection points and treatment volumes to create a personalised plan.
+              </li>
+              <li class="relative pl-4 before:absolute before:left-0 before:top-[7px] before:h-1.5 before:w-1.5 before:bg-[#B5D214]">
+                With a focus on clinical expertise, precise filler placement and carefully planned facial enhancements, VCare hair and skin clinics aims to restore lost volume, enhance facial contours and achieve balanced, natural-looking results.
+              </li>
+            </ul>
 
-              <div class="mt-6 flex flex-col gap-3 sm:flex-row">
-                <a href="#book" class="flex flex-1 items-center justify-center gap-2 rounded-md bg-[#003B8B] px-3 py-3 text-xs text-white transition-colors hover:bg-[#062C65]">
-                  Book Your Consultation
-                </a>
-
-                <a href="tel:+910000000000" class="flex flex-1 items-center justify-center gap-2 rounded-md border border-[#b9d84a] px-3 py-3 text-xs text-[#003B8B] transition-colors hover:bg-[#b9d84a]/10">
-                  Connect With Us
-                </a>
-              </div>
+            <div class="mt-6 flex flex-col gap-3 sm:flex-row">
+              <a href="#book" class="flex flex-1 items-center justify-center gap-2 rounded-md bg-[#003B8B] px-3 py-3 text-xs text-white transition-colors hover:bg-[#062C65]">Book Your Consultation</a>
+              <a href="tel:+910000000000" class="flex flex-1 items-center justify-center gap-2 rounded-md border border-[#b9d84a] px-3 py-3 text-xs text-[#003B8B] transition-colors hover:bg-[#b9d84a]/10">Connect With Us</a>
             </div>
-          </article>
+          </div>
+        </article>
 
 
-          <!-- SKIN BOOSTERS CARD 1 -->
-          <article class="swiper-slide !flex !h-auto flex-col rounded-lg bg-white p-3 shadow-sm">
+        <!-- SKIN BOOSTERS CARD 1 -->
+        <article class="swiper-slide !flex !h-auto flex-col rounded-lg bg-white p-3 shadow-sm">
 
-            <div class="inj-swiper swiper relative aspect-[491/334] w-full overflow-hidden rounded-md bg-[#f1e6e6]">
-              <div class="swiper-wrapper">
-                <div class="swiper-slide">
-                  <img src="./src/images/Chin Augmentation_skin-booster-01.webp" alt="Skin Boosters" loading="lazy" class="h-full w-full object-cover" />
-                </div>
-                <div class="swiper-slide">
-                  <img src="./src/images/Temple augmentation_skin-booster-02.webp" alt="Skin Boosters" loading="lazy" class="h-full w-full object-cover" />
-                </div>
-                <div class="swiper-slide">
-                  <img src="./src/images/Age-related volume loss_skin-booster-03.webp" alt="Skin Boosters" loading="lazy" class="h-full w-full object-cover" />
-                </div>
-                <div class="swiper-slide">
-                  <img src="./src/images/Jawline definition_skin-booster-04.webp" alt="Skin Boosters" loading="lazy" class="h-full w-full object-cover" />
-                </div>
-                   <div class="swiper-slide">
-                  <img src="./src/images/Lip Augmentation-skin-booster-05.webp" alt="Skin Boosters" loading="lazy" class="h-full w-full object-cover" />
-                </div>
-                   <div class="swiper-slide">
-                  <img src="./src/images/Perioral line Correction-skin-booster-06.webp" alt="Skin Boosters" loading="lazy" class="h-full w-full object-cover" />
-                </div>
-              </div>
-
-              <button type="button" aria-label="Previous image"
-                class="inj-prev absolute left-2 top-1/2 z-10 grid h-6 w-6 -translate-y-1/2 place-items-center rounded-full border border-slate-500 bg-white/60 text-slate-700 transition hover:bg-white">
-                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M15 6l-6 6 6 6"/>
-                </svg>
-              </button>
-
-              <button type="button" aria-label="Next image"
-                class="inj-next absolute right-2 top-1/2 z-10 grid h-6 w-6 -translate-y-1/2 place-items-center rounded-full border border-slate-500 bg-white/60 text-slate-700 transition hover:bg-white">
-                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M9 6l6 6-6 6"/>
-                </svg>
-              </button>
-
-              <div class="swiper-pagination"></div>
+          <div class="inj-swiper swiper relative aspect-[491/334] w-full overflow-hidden rounded-md bg-[#f1e6e6]">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide"><img src="./src/images/Chin Augmentation_skin-booster-01.webp" alt="Skin Boosters" loading="lazy" class="h-full w-full object-cover" /></div>
+              <div class="swiper-slide"><img src="./src/images/Temple augmentation_skin-booster-02.webp" alt="Skin Boosters" loading="lazy" class="h-full w-full object-cover" /></div>
+              <div class="swiper-slide"><img src="./src/images/Age-related volume loss_skin-booster-03.webp" alt="Skin Boosters" loading="lazy" class="h-full w-full object-cover" /></div>
+              <div class="swiper-slide"><img src="./src/images/Jawline definition_skin-booster-04.webp" alt="Skin Boosters" loading="lazy" class="h-full w-full object-cover" /></div>
+              <div class="swiper-slide"><img src="./src/images/Lip Augmentation-skin-booster-05.webp" alt="Skin Boosters" loading="lazy" class="h-full w-full object-cover" /></div>
+              <div class="swiper-slide"><img src="./src/images/Perioral line Correction-skin-booster-06.webp" alt="Skin Boosters" loading="lazy" class="h-full w-full object-cover" /></div>
             </div>
 
-            <div class="flex flex-1 flex-col px-1 pt-5">
-              <h3 class="text-xl font-medium text-[#003B8B] !text-start">Skin Boosters</h3>
+            <button type="button" aria-label="Previous image"
+              class="inj-prev absolute left-2 top-1/2 z-10 grid h-6 w-6 -translate-y-1/2 place-items-center rounded-full border border-slate-500 bg-white/60 text-slate-700 transition hover:bg-white">
+              <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>
+            </button>
+            <button type="button" aria-label="Next image"
+              class="inj-next absolute right-2 top-1/2 z-10 grid h-6 w-6 -translate-y-1/2 place-items-center rounded-full border border-slate-500 bg-white/60 text-slate-700 transition hover:bg-white">
+              <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+            </button>
 
-              <p class="mt-2 text-[11px] uppercase tracking-wide text-slate-500">
-                Beyond hydration. The science of skin rejuvenation.
-              </p>
+            <div class="swiper-pagination"></div>
+          </div>
 
-              <ul class="mt-4 flex-1 space-y-3 text-[13px] leading-[1.55] text-slate-700">
-                <li class="relative pl-4 before:absolute before:left-0 before:top-[7px] before:h-1.5 before:w-1.5 before:bg-[#B5D214]">
-                 Experience advanced skin hydration with Skinvive at VCare Hair & Skin Clinics. This injectable hyaluronic acid skin booster is designed to improve skin hydration, smoothness and overall skin quality without adding noticeable facial volume or altering your natural facial contours.
-                </li>
+          <div class="flex flex-1 flex-col px-1 pt-5">
+            <h3 class="text-xl font-medium text-[#003B8B] !text-start">Skin Boosters</h3>
 
-                <li class="relative pl-4 before:absolute before:left-0 before:top-[7px] before:h-1.5 before:w-1.5 before:bg-[#B5D214]">
-                  Administered by experienced aesthetic doctors, Skinvive treatments at VCare are personalised to your skin needs, helping you achieve a fresher, smoother and naturally radiant, glass-skin-inspired appearance.
-                </li>
+            <p class="text-sm leading-6 text-gray-600">Beyond hydration. The science of skin rejuvenation.</p>
 
-                <!-- <li class="relative pl-4 before:absolute before:left-0 before:top-[7px] before:h-1.5 before:w-1.5 before:bg-[#B5D214]">
-                  With an understanding of skin anatomy, precise injection techniques and personalised treatment protocols, our doctors focus on improving skin smoothness, elasticity and radiance while preserving your natural facial contours.
-                </li> -->
-              </ul>
+            <ul class="readmore-list mt-4 flex-1 space-y-3 text-[13px] leading-[1.55] text-slate-700">
+              <li class="relative pl-4 before:absolute before:left-0 before:top-[7px] before:h-1.5 before:w-1.5 before:bg-[#B5D214]">
+                Experience advanced skin hydration with Skinvive at VCare Hair & Skin Clinics. This injectable hyaluronic acid skin booster is designed to improve skin hydration, smoothness and overall skin quality without adding noticeable facial volume or altering your natural facial contours.
+              </li>
+              <li class="relative pl-4 before:absolute before:left-0 before:top-[7px] before:h-1.5 before:w-1.5 before:bg-[#B5D214]">
+                Administered by experienced aesthetic doctors, Skinvive treatments at VCare are personalised to your skin needs, helping you achieve a fresher, smoother and naturally radiant, glass-skin-inspired appearance.
+              </li>
+              <!-- <li class="relative pl-4 before:absolute before:left-0 before:top-[7px] before:h-1.5 before:w-1.5 before:bg-[#B5D214]">
+                With an understanding of skin anatomy, precise injection techniques and personalised treatment protocols, our doctors focus on improving skin smoothness, elasticity and radiance while preserving your natural facial contours.
+              </li> -->
+            </ul>
 
-              <div class="mt-6 flex flex-col gap-3 sm:flex-row">
-                <a href="#book" class="flex flex-1 items-center justify-center gap-2 rounded-md bg-[#003B8B] px-3 py-3 text-xs text-white transition-colors hover:bg-[#062C65]">
-                  Book Your Consultation
-                </a>
-
-                <a href="tel:+910000000000" class="flex flex-1 items-center justify-center gap-2 rounded-md border border-[#b9d84a] px-3 py-3 text-xs text-[#003B8B] transition-colors hover:bg-[#b9d84a]/10">
-                  Connect With Us
-                </a>
-              </div>
+            <div class="mt-6 flex flex-col gap-3 sm:flex-row">
+              <a href="#book" class="flex flex-1 items-center justify-center gap-2 rounded-md bg-[#003B8B] px-3 py-3 text-xs text-white transition-colors hover:bg-[#062C65]">Book Your Consultation</a>
+              <a href="tel:+910000000000" class="flex flex-1 items-center justify-center gap-2 rounded-md border border-[#b9d84a] px-3 py-3 text-xs text-[#003B8B] transition-colors hover:bg-[#b9d84a]/10">Connect With Us</a>
             </div>
-          </article>
+          </div>
+        </article>
 
 
-          <!-- SKIN BOOSTERS CARD 2 -->
-          <article class="swiper-slide !flex !h-auto flex-col rounded-lg bg-white p-3 shadow-sm">
+        <!-- SKIN BOOSTERS CARD 2 -->
+        <article class="swiper-slide !flex !h-auto flex-col rounded-lg bg-white p-3 shadow-sm">
 
-            <div class="inj-swiper swiper relative aspect-[491/334] w-full overflow-hidden rounded-md bg-[#f1e6e6]">
-              <div class="swiper-wrapper">
-                <div class="swiper-slide">
-                  <img src="https://placehold.co/491x334" alt="Skin Boosters" loading="lazy" class="h-full w-full object-cover" />
-                </div>
-                <div class="swiper-slide">
-                  <img src="https://placehold.co/491x334" alt="Skin Boosters" loading="lazy" class="h-full w-full object-cover" />
-                </div>
-                <div class="swiper-slide">
-                  <img src="https://placehold.co/491x334" alt="Skin Boosters" loading="lazy" class="h-full w-full object-cover" />
-                </div>
-                <div class="swiper-slide">
-                  <img src="https://placehold.co/491x334" alt="Skin Boosters" loading="lazy" class="h-full w-full object-cover" />
-                </div>
-              </div>
-
-              <button type="button" aria-label="Previous image"
-                class="inj-prev absolute left-2 top-1/2 z-10 grid h-6 w-6 -translate-y-1/2 place-items-center rounded-full border border-slate-500 bg-white/60 text-slate-700 transition hover:bg-white">
-                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M15 6l-6 6 6 6"/>
-                </svg>
-              </button>
-
-              <button type="button" aria-label="Next image"
-                class="inj-next absolute right-2 top-1/2 z-10 grid h-6 w-6 -translate-y-1/2 place-items-center rounded-full border border-slate-500 bg-white/60 text-slate-700 transition hover:bg-white">
-                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M9 6l6 6-6 6"/>
-                </svg>
-              </button>
-
-              <div class="swiper-pagination"></div>
+          <div class="inj-swiper swiper relative aspect-[491/334] w-full overflow-hidden rounded-md bg-[#f1e6e6]">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide"><img src="https://placehold.co/491x334" alt="Skin Boosters" loading="lazy" class="h-full w-full object-cover" /></div>
+              <div class="swiper-slide"><img src="https://placehold.co/491x334" alt="Skin Boosters" loading="lazy" class="h-full w-full object-cover" /></div>
+              <div class="swiper-slide"><img src="https://placehold.co/491x334" alt="Skin Boosters" loading="lazy" class="h-full w-full object-cover" /></div>
+              <div class="swiper-slide"><img src="https://placehold.co/491x334" alt="Skin Boosters" loading="lazy" class="h-full w-full object-cover" /></div>
             </div>
 
-            <div class="flex flex-1 flex-col px-1 pt-5">
-              <h3 class="text-xl font-medium text-[#003B8B] !text-start">Skin Boosters</h3>
+            <button type="button" aria-label="Previous image"
+              class="inj-prev absolute left-2 top-1/2 z-10 grid h-6 w-6 -translate-y-1/2 place-items-center rounded-full border border-slate-500 bg-white/60 text-slate-700 transition hover:bg-white">
+              <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>
+            </button>
+            <button type="button" aria-label="Next image"
+              class="inj-next absolute right-2 top-1/2 z-10 grid h-6 w-6 -translate-y-1/2 place-items-center rounded-full border border-slate-500 bg-white/60 text-slate-700 transition hover:bg-white">
+              <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+            </button>
 
-              <p class="mt-2 text-[11px] uppercase tracking-wide text-slate-500">
-                Beyond hydration. The science of skin rejuvenation.
-              </p>
+            <div class="swiper-pagination"></div>
+          </div>
 
-              <ul class="mt-4 flex-1 space-y-3 text-[13px] leading-[1.55] text-slate-700">
-                <li class="relative pl-4 before:absolute before:left-0 before:top-[7px] before:h-1.5 before:w-1.5 before:bg-[#B5D214]">
-                  At VCare Hair &amp; Skin Clinics, skin booster treatments combine advanced injectable skin rejuvenation techniques to improve skin hydration, texture, and overall skin quality.
-                </li>
+          <div class="flex flex-1 flex-col px-1 pt-5">
+            <h3 class="text-xl font-medium text-[#003B8B] !text-start">Skin Boosters</h3>
 
-                <li class="relative pl-4 before:absolute before:left-0 before:top-[7px] before:h-1.5 before:w-1.5 before:bg-[#B5D214]">
-                  VCare's aesthetic doctors carefully evaluate your skin's hydration levels, texture, visible aging concerns, and individual needs before recommending a suitable skin booster formulation and treatment plan.
-                </li>
+            <p class="text-sm leading-6 text-gray-600">Beyond hydration. The science of skin rejuvenation.</p>
 
-                <li class="relative pl-4 before:absolute before:left-0 before:top-[7px] before:h-1.5 before:w-1.5 before:bg-[#B5D214]">
-                  With an understanding of skin anatomy, precise injection techniques and personalised treatment protocols, our doctors focus on improving skin smoothness, elasticity and radiance while preserving your natural facial contours.
-                </li>
-              </ul>
+            <ul class="readmore-list mt-4 flex-1 space-y-3 text-[13px] leading-[1.55] text-slate-700">
+              <li class="relative pl-4 before:absolute before:left-0 before:top-[7px] before:h-1.5 before:w-1.5 before:bg-[#B5D214]">
+                At VCare Hair &amp; Skin Clinics, skin booster treatments combine advanced injectable skin rejuvenation techniques to improve skin hydration, texture, and overall skin quality.
+              </li>
+              <li class="relative pl-4 before:absolute before:left-0 before:top-[7px] before:h-1.5 before:w-1.5 before:bg-[#B5D214]">
+                VCare's aesthetic doctors carefully evaluate your skin's hydration levels, texture, visible aging concerns, and individual needs before recommending a suitable skin booster formulation and treatment plan.
+              </li>
+              <li class="relative pl-4 before:absolute before:left-0 before:top-[7px] before:h-1.5 before:w-1.5 before:bg-[#B5D214]">
+                With an understanding of skin anatomy, precise injection techniques and personalised treatment protocols, our doctors focus on improving skin smoothness, elasticity and radiance while preserving your natural facial contours.
+              </li>
+            </ul>
 
-              <div class="mt-6 flex flex-col gap-3 sm:flex-row">
-                <a href="#book" class="flex flex-1 items-center justify-center gap-2 rounded-md bg-[#003B8B] px-3 py-3 text-xs text-white transition-colors hover:bg-[#062C65]">
-                  Book Your Consultation
-                </a>
-
-                <a href="tel:+910000000000" class="flex flex-1 items-center justify-center gap-2 rounded-md border border-[#b9d84a] px-3 py-3 text-xs text-[#003B8B] transition-colors hover:bg-[#b9d84a]/10">
-                  Connect With Us
-                </a>
-              </div>
+            <div class="mt-6 flex flex-col gap-3 sm:flex-row">
+              <a href="#book" class="flex flex-1 items-center justify-center gap-2 rounded-md bg-[#003B8B] px-3 py-3 text-xs text-white transition-colors hover:bg-[#062C65]">Book Your Consultation</a>
+              <a href="tel:+910000000000" class="flex flex-1 items-center justify-center gap-2 rounded-md border border-[#b9d84a] px-3 py-3 text-xs text-[#003B8B] transition-colors hover:bg-[#b9d84a]/10">Connect With Us</a>
             </div>
-          </article>
-
-        </div>
-      </div>
-
-
-      <!-- INJECTABLES NAVIGATION -->
-      <div class="mt-6 flex justify-center gap-4">
-
-        <button type="button"
-      class="injectablesPrev group flex h-9 w-9 items-center justify-center rounded-full border border-[#777] transition duration-300 hover:border-[#003B8B] hover:bg-[#003B8B] [&.swiper-button-disabled]:opacity-40 [&.swiper-button-disabled]:pointer-events-none"
-      aria-label="Previous injectables slide">
-      <img
-        src="data:image/svg+xml,%3csvg%20width='16'%20height='16'%20viewBox='0%200%2016%2016'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M15.0711%208.00002H0.928932M6.23223%2013.3033L0.928932%208.00002L6.23223%202.69672'%20stroke='%23636262'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3c/svg%3e"
-        alt=""
-        class="h-4 w-4 transition duration-300 group-hover:brightness-0 group-hover:invert"
-      />
-    </button>
-
-    <button type="button"
-      class="injectablesNext group flex h-9 w-9 items-center justify-center rounded-full border border-[#777] transition duration-300 hover:border-[#003B8B] hover:bg-[#003B8B] [&.swiper-button-disabled]:opacity-40 [&.swiper-button-disabled]:pointer-events-none"
-      aria-label="Next injectables slide">
-      <img
-        src="data:image/svg+xml,%3csvg%20width='16'%20height='16'%20viewBox='0%200%2016%2016'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M0.928932%208.00002H15.0711M9.76777%2013.3033L15.0711%208.00002L9.76777%202.69672'%20stroke='%23636262'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3c/svg%3e"
-        alt=""
-        class="h-4 w-4 transition duration-300 group-hover:brightness-0 group-hover:invert"
-      />
-    </button>
+          </div>
+        </article>
 
       </div>
     </div>
-  </section>
 
+
+    <!-- INJECTABLES NAVIGATION -->
+    <div class="mt-6 flex justify-center gap-4">
+
+      <button type="button"
+        class="injectablesPrev group flex h-9 w-9 items-center justify-center rounded-full border border-[#777] transition duration-300 hover:border-[#003B8B] hover:bg-[#003B8B] [&.swiper-button-disabled]:pointer-events-none [&.swiper-button-disabled]:opacity-40"
+        aria-label="Previous injectables slide">
+        <img
+          src="data:image/svg+xml,%3csvg%20width='16'%20height='16'%20viewBox='0%200%2016%2016'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M15.0711%208.00002H0.928932M6.23223%2013.3033L0.928932%208.00002L6.23223%202.69672'%20stroke='%23636262'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3c/svg%3e"
+          alt=""
+          class="h-4 w-4 transition duration-300 group-hover:brightness-0 group-hover:invert"
+        />
+      </button>
+
+      <button type="button"
+        class="injectablesNext group flex h-9 w-9 items-center justify-center rounded-full border border-[#777] transition duration-300 hover:border-[#003B8B] hover:bg-[#003B8B] [&.swiper-button-disabled]:pointer-events-none [&.swiper-button-disabled]:opacity-40"
+        aria-label="Next injectables slide">
+        <img
+          src="data:image/svg+xml,%3csvg%20width='16'%20height='16'%20viewBox='0%200%2016%2016'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M0.928932%208.00002H15.0711M9.76777%2013.3033L15.0711%208.00002L9.76777%202.69672'%20stroke='%23636262'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3c/svg%3e"
+          alt=""
+          class="h-4 w-4 transition duration-300 group-hover:brightness-0 group-hover:invert"
+        />
+      </button>
+
+    </div>
+  </div>
+</section>
 
   <!-- =====================================================
        RESULTS SECTION
@@ -626,7 +617,7 @@
 
   
 
-<section class="max-w-[1640px] mx-auto px-6 lg:px-20 py-12 ">
+<section class="max-w-[1640px] mx-auto px-6 lg:px-20 py-8">
 
   <!-- Heading -->
   <h2 class="text-3xl lg:text-[34px] font-normal text-center text-neutral-900">Meet Our Doctors</h2>
@@ -928,7 +919,7 @@
 
 </section>
 
-<section class="max-w-[1640px] mx-auto lg:px-[75px] py-2 font-['Inter',sans-serif]">
+<section class="max-w-[1640px] mx-auto lg:px-[75px] font-['Inter',sans-serif]">
 
   <!-- Heading -->
   <h2 class="text-3xl lg:text-[34px] font-normal text-center text-neutral-900">
@@ -968,230 +959,256 @@
   </div>
 </section>
 
-  <section class=" bg-[#E9F0C1]">
-    <div class="max-w-[1640px] mx-auto px-6 lg:px-14 py-12">
-    <h2> Why choose VCare for facial injectables?</h2>
+  <section class="bg-[#E9F0C1]">
+  <div class="max-w-[1640px] mx-auto px-6 lg:px-14 py-12">
+    <h2>Why choose VCare for facial injectables?</h2>
     <p class="text-center pt-2">Aesthetic Expertise. Clinical Precision. Personalised Care.</p>
-    <div class="grid lg:grid-cols-2 gap-10 lg:gap-24 items-start mt-26  ">
+    <div class="grid lg:grid-cols-2 gap-10 lg:gap-24 items-start mt-26">
 
-        <!-- Accordion -->
-       <div id="accordion">
+      <!-- Accordion -->
+      <div id="accordion">
 
-          <div class="acc-item is-open border-b border-[#1A1A1A]">
-            <button type="button" aria-expanded="true"
-              class="acc-btn w-full flex items-center gap-3 py-5 text-left text-[17px] font-medium">
-              <span class="w-2 h-2 bg-lime-600 shrink-0"></span>
-              Experienced Cosmetic Experts
-            </button>
-            <div class="acc-panel">
-              <div>
-                <p class="pl-5 pb-5 text-sm text-neutral-700">Expert-led facial assessment and treatment planning.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="acc-item border-b border-[#1A1A1A]">
-            <button type="button" aria-expanded="false"
-              class="acc-btn w-full flex items-center gap-3 py-5 text-left text-[17px] font-medium">
-              <span class="w-2 h-2 bg-lime-600 shrink-0"></span>
-              Advanced Skin Diagnostics
-            </button>
-            <div class="acc-panel">
-              <div>
-                <p class="pl-5 pb-5 text-sm text-neutral-700">AI-assisted 8-Spectrum Skin Diagnosis Technology.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="acc-item border-b border-[#1A1A1A]">
-            <button type="button" aria-expanded="false"
-              class="acc-btn w-full flex items-center gap-3 py-5 text-left text-[17px] font-medium">
-              <span class="w-2 h-2 bg-lime-600 shrink-0"></span>
-             Individualised Aesthetic Plans
-            </button>
-            <div class="acc-panel">
-              <div>
-                <p class="pl-5 pb-5 text-sm text-neutral-700">Treatments planned around your facial features and concerns.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="acc-item border-b border-[#1A1A1A]">
-            <button type="button" aria-expanded="false"
-              class="acc-btn w-full flex items-center gap-3 py-5 text-left text-[17px] font-medium">
-              <span class="w-2 h-2 bg-lime-600 shrink-0"></span>
-           Clinical Safety & Hygiene
-            </button>
-            <div class="acc-panel">
-              <div>
-                <p class="pl-5 pb-5 text-sm text-neutral-700">Emphasis on product authenticity, hygiene and clinical protocols.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="acc-item border-b border-[#1A1A1A]">
-            <button type="button" aria-expanded="false"
-              class="acc-btn w-full flex items-center gap-3 py-5 text-left text-[17px] font-medium">
-              <span class="w-2 h-2 bg-lime-600 shrink-0"></span>
-             Continuous Follow-Up
-            </button>
-            <div class="acc-panel">
-              <div>
-                <p class="pl-5 pb-5 text-sm text-neutral-700">Professional post-treatment guidance and care.</p>
-              </div>
-            </div>
-          </div>
-          <div class="acc-item border-b border-[#1A1A1A]">
-            <button type="button" aria-expanded="false"
-              class="acc-btn w-full flex items-center gap-3 py-5 text-left text-[17px] font-medium">
-              <span class="w-2 h-2 bg-lime-600 shrink-0"></span>
-            Trusted Hair & Skin Care Brand-Up
-            </button>
-            <div class="acc-panel">
-              <div>
-                <p class="pl-5 pb-5 text-sm text-neutral-700">Trusted by 20 Lakh+ clients across the VCare network.</p>
-              </div>
-            </div>
-          </div>
-
+        <div class="acc-item is-open border-b border-[#1A1A1A]" data-img="./src/images/image_01.webp">
+          <button type="button" aria-expanded="true" class="acc-btn w-full flex items-center gap-3 py-5 text-left text-[17px] font-medium">
+            <span class="w-2 h-2 bg-lime-600 shrink-0"></span>
+            Experienced Cosmetic Experts
+          </button>
+          <div class="acc-panel"><div>
+            <p class="pl-5 pb-5 text-sm text-neutral-700">Expert-led facial assessment and treatment planning.</p>
+          </div></div>
         </div>
+
+        <div class="acc-item border-b border-[#1A1A1A]" data-img="./src/images/image_02.webp">
+          <button type="button" aria-expanded="false" class="acc-btn w-full flex items-center gap-3 py-5 text-left text-[17px] font-medium">
+            <span class="w-2 h-2 bg-lime-600 shrink-0"></span>
+            Advanced Skin Diagnostics
+          </button>
+          <div class="acc-panel"><div>
+            <p class="pl-5 pb-5 text-sm text-neutral-700">AI-assisted 8-Spectrum Skin Diagnosis Technology.</p>
+          </div></div>
+        </div>
+
+        <div class="acc-item border-b border-[#1A1A1A]" data-img="./src/images/image_03.webp">
+          <button type="button" aria-expanded="false" class="acc-btn w-full flex items-center gap-3 py-5 text-left text-[17px] font-medium">
+            <span class="w-2 h-2 bg-lime-600 shrink-0"></span>
+            Individualised Aesthetic Plans
+          </button>
+          <div class="acc-panel"><div>
+            <p class="pl-5 pb-5 text-sm text-neutral-700">Treatments planned around your facial features and concerns.</p>
+          </div></div>
+        </div>
+
+        <div class="acc-item border-b border-[#1A1A1A]" data-img="./src/images/image_04.webp">
+          <button type="button" aria-expanded="false" class="acc-btn w-full flex items-center gap-3 py-5 text-left text-[17px] font-medium">
+            <span class="w-2 h-2 bg-lime-600 shrink-0"></span>
+            Clinical Safety & Hygiene
+          </button>
+          <div class="acc-panel"><div>
+            <p class="pl-5 pb-5 text-sm text-neutral-700">Emphasis on product authenticity, hygiene and clinical protocols.</p>
+          </div></div>
+        </div>
+
+        <div class="acc-item border-b border-[#1A1A1A]" data-img="./src/images/image_05.webp">
+          <button type="button" aria-expanded="false" class="acc-btn w-full flex items-center gap-3 py-5 text-left text-[17px] font-medium">
+            <span class="w-2 h-2 bg-lime-600 shrink-0"></span>
+            Continuous Follow-Up
+          </button>
+          <div class="acc-panel"><div>
+            <p class="pl-5 pb-5 text-sm text-neutral-700">Professional post-treatment guidance and care.</p>
+          </div></div>
+        </div>
+
+        <div class="acc-item border-b border-[#1A1A1A]" data-img="./src/images/image_06.webp">
+          <button type="button" aria-expanded="false" class="acc-btn w-full flex items-center gap-3 py-5 text-left text-[17px] font-medium">
+            <span class="w-2 h-2 bg-lime-600 shrink-0"></span>
+            Trusted Hair & Skin Care Brand-Up
+          </button>
+          <div class="acc-panel"><div>
+            <p class="pl-5 pb-5 text-sm text-neutral-700">Trusted by 20 Lakh+ clients across the VCare network.</p>
+          </div></div>
+        </div>
+
+      </div>
 
       <!-- Image (772x525) -->
       <div>
         <div class="rounded-xl overflow-hidden bg-neutral-100 aspect-[772/525]">
-        <img src="https://placehold.co/772x525" alt="" class="w-full h-full object-cover" />
+          <img id="acc-image"
+               src="./src/images/image_01.webp"
+               alt=""
+               class="w-full h-full object-cover acc-img" />
+        </div>
       </div>
- 
-       
-      </div>
+
     </div>
-    </div>
-  </section>
+  </div>
+</section>
+  <section id="reviews" class="swiper-sections bg-[#0A2947] py-10 md:py-14">
+  <div class="mx-auto w-full max-w-[1568px] px-5 md:px-6">
 
-    <section id="reviews" class="swiper-section bg-[#0A2947] py-10 md:py-14 ">
-      <div class="mx-auto w-full max-w-[1568px] px-5 md:px-6">
+    <h2 class="mb-2 text-center !text-white">Google Reviews</h2>
+    <div class="flex items-center justify-center gap-2">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="24" height="24" class="shrink-0">
+    <path fill="#4285F4" d="M43.6 24.5c0-1.4-.1-2.8-.4-4.1H24v7.8h11c-.5 2.5-1.9 4.6-4 6v5h6.5c3.8-3.5 6.1-8.6 6.1-14.7z"></path>
+    <path fill="#34A853" d="M24 44c5.4 0 9.9-1.8 13.2-4.8l-6.5-5c-1.8 1.2-4 1.9-6.7 1.9-5.1 0-9.5-3.4-11.1-8H6.2v5.1C9.5 39.7 16.2 44 24 44z"></path>
+    <path fill="#FBBC05" d="M12.9 28.1c-.4-1.2-.7-2.6-.7-4s.3-2.8.7-4v-5.1H6.2C4.8 17.7 4 20.8 4 24.1s.8 6.4 2.2 9.1l6.7-5.1z"></path>
+    <path fill="#EA4335" d="M24 12.1c2.9 0 5.5 1 7.5 3l5.7-5.7C33.8 6.2 29.4 4 24 4 16.2 4 9.5 8.3 6.2 15l6.7 5.1c1.6-4.6 6-8 11.1-8z"></path>
+  </svg>
+  <p class="!text-white">4.8</p>
 
-        <h2 class="mb-10 text-center !text-white">Google Reviews</h2>
-        <img src="./src/images/starstar4.svg" alt="Star rating" class="mx-auto block" />
-        <h5 class="mt-3 text-center !text-white">Based on 71000+ Google Reviews</h5>
+  <img src="./src/images/4.5star (1).svg" alt="Star rating" class=" block" />
+</div>
+    <h5 class="mt-3 text-center !text-white">Based on 71000+ Google Reviews</h5>
+    
 
-        <div class="swiper hairFallSwiper mt-10">
-          <div class="swiper-wrapper">
+    <div class="swiper hairFallSwiper mt-10">
+      <div class="swiper-wrapper items-start">
 
-            <div class="swiper-slide">
-              <div class="flex aspect-video w-full flex-col items-start justify-between overflow-hidden rounded-[10px] border border-[#EBDADA] bg-[#d9cecc] p-[10px] shadow-sm">
-               <p class="readmore-text text-sm leading-6 text-gray-600">
-                 Visited for Botox treatment for forehead lines and fine wrinkles. The results looked very subtle and natural without making my face look stiff. The doctor explained the procedure clearly which made me feel comfortable throughout. 
-
-                </p>
-                <div class="mb-[29px] ml-[4px] flex w-full items-center justify-start gap-2">
-                  <img src="/src/images/Ellipse 245.svg" alt="Varun" class="rounded-full object-cover" />
-                  <div class="flex flex-col items-start">
-                    <p class="m-0 text-[11px] font-medium leading-[14px] text-[#292323]">Varun</p>
-                    <span class="text-[12px] leading-[12px] text-[#716565]">Madurai | Verified Review</span>
-                  </div>
-                </div>
+        <!-- Review 1 -->
+        <div class="swiper-slide !h-auto">
+          <div class="flex min-h-[220px] w-full flex-col items-start gap-3 overflow-hidden rounded-[10px] border border-[#EBDADA] bg-[#d9cecc] p-[10px] shadow-sm">
+            <p class="readmore-text line-clamp-3 text-sm leading-6 text-gray-600">
+              Visited for Botox treatment for forehead lines and fine wrinkles. The results looked very subtle and natural without making my face look stiff. The doctor explained the procedure clearly which made me feel comfortable throughout.
+            </p>
+            <div class="mb-[10px] ml-[4px] mt-auto flex w-full items-center justify-start gap-2">
+              <div class="flex h-11 w-11 items-center justify-center rounded-full bg-[#262F33] font-bold text-white">R</div>
+              <div class="flex flex-col items-start">
+                <p class="m-0 text-[11px] font-medium leading-[14px] text-[#292323]"> Rajakumari R</p>
+                <span class="text-[12px] leading-[12px] text-[#716565]"> R.S.Puram - Coimbatore | Verified Review</span>
               </div>
             </div>
-
-            <div class="swiper-slide">
-              <div class="flex aspect-video w-full flex-col items-start justify-between overflow-hidden rounded-[10px] border border-[#EBDADA] bg-[#d9cecc] p-[10px] shadow-sm">
-               <p class="readmore-text text-sm leading-6 text-gray-600">
-                  Lorem ipsum dolor sit amet consectetur. Ac at nunc ornare libero auctor. Porttitor sed turpis odio erat gravida dui dui ut sem. Nisl sit quis ac et arcu luctus eu sit pellentesque.
-                </p>
-                <div class="mb-[29px] ml-[4px] flex w-full items-center justify-start gap-2">
-                  <div class="flex h-11 w-11 items-center justify-center rounded-full bg-[#262F33] font-bold text-white">v</div>
-                  <div class="flex flex-col items-start">
-                    <p class="m-0 text-[11px] font-medium leading-[14px] text-[#292323]">Varun</p>
-                    <span class="text-[12px] leading-[12px] text-[#716565]">Madurai | Verified Review</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="swiper-slide">
-              <div class="flex aspect-video w-full flex-col items-start justify-between overflow-hidden rounded-[10px] border border-[#EBDADA] bg-[#d9cecc] p-[10px] shadow-sm">
-               <p class="readmore-text text-sm leading-6 text-gray-600">
-                  Lorem ipsum dolor sit amet consectetur. Ac at nunc ornare libero auctor. Porttitor sed turpis odio erat gravida dui dui ut sem. Nisl sit quis ac et arcu luctus eu sit pellentesque.
-                </p>
-                <div class="mb-[29px] ml-[4px] flex w-full items-center justify-start gap-2">
-                  <div class="flex flex-col items-start">
-                    <p class="m-0 text-[11px] font-medium leading-[14px] text-[#292323]">Varun</p>
-                    <span class="text-[12px] leading-[12px] text-[#716565]">Madurai | Verified Review</span>
-                  </div>
-
-                  <!-- Star rating on the right -->
-                  <img src="./src/images/starstar4.svg" alt="Star rating" class="ml-auto h-5 w-auto shrink-0" />
-
-                </div>
-              </div>
-            </div>
-
-            <div class="swiper-slide">
-              <div class="flex aspect-video w-full flex-col items-start justify-between overflow-hidden rounded-[10px] border border-[#EBDADA] bg-[#d9cecc] p-[10px] shadow-sm">
-               <p class="readmore-text text-sm leading-6 text-gray-600">
-                  Lorem ipsum dolor sit amet consectetur. Ac at nunc ornare libero auctor. Porttitor sed turpis odio erat gravida dui dui ut sem. Nisl sit quis ac et arcu luctus eu sit pellentesque.
-                </p>
-                <div class="mb-[29px] ml-[4px] flex w-full items-center justify-start gap-2">
-                  <img src="/src/images/Ellipse 245.svg" alt="Varun" class="rounded-full object-cover" />
-                  <div class="flex flex-col items-start">
-                    <p class="m-0 text-[11px] font-medium leading-[14px] text-[#292323]">Varun</p>
-                    <span class="text-[12px] leading-[12px] text-[#716565]">Madurai | Verified Review</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
           </div>
         </div>
 
-        <!-- Swiper Navigation -->
-        <div class="mt-5 flex justify-center gap-3">
-          <button type="button"
-      class="hairFallPrev group flex h-9 w-9 items-center justify-center rounded-full border border-[#777] transition duration-300 hover:border-[#003B8B] hover:bg-[#003B8B] [&.swiper-button-disabled]:opacity-40 [&.swiper-button-disabled]:pointer-events-none"
-      aria-label="Previous">
-      <img
-        src="data:image/svg+xml,%3csvg%20width='16'%20height='16'%20viewBox='0%200%2016%2016'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M15.0711%208.00002H0.928932M6.23223%2013.3033L0.928932%208.00002L6.23223%202.69672'%20stroke='%23636262'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3c/svg%3e"
-        alt=""
-        class="h-4 w-4 transition duration-300 group-hover:brightness-0 group-hover:invert"
-      />
-    </button>
-
-    <button type="button"
-      class="hairFallNext group flex h-9 w-9 items-center justify-center rounded-full border border-[#777] transition duration-300 hover:border-[#003B8B] hover:bg-[#003B8B] [&.swiper-button-disabled]:opacity-40 [&.swiper-button-disabled]:pointer-events-none"
-      aria-label="Next">
-      <img
-        src="data:image/svg+xml,%3csvg%20width='16'%20height='16'%20viewBox='0%200%2016%2016'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M0.928932%208.00002H15.0711M9.76777%2013.3033L15.0711%208.00002L9.76777%202.69672'%20stroke='%23636262'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3c/svg%3e"
-        alt=""
-        class="h-4 w-4 transition duration-300 group-hover:brightness-0 group-hover:invert"
-      />
-    </button>
+        <!-- Review 2 -->
+        <div class="swiper-slide !h-auto">
+          <div class="flex min-h-[220px] w-full flex-col items-start gap-3 overflow-hidden rounded-[10px] border border-[#EBDADA] bg-[#d9cecc] p-[10px] shadow-sm">
+            <p class="readmore-text line-clamp-3 text-sm leading-6 text-gray-600">
+              I was nervous about getting Botox for the first time, but the doctor carefully assessed my face and ensured a subtle, natural look. My forehead lines disappeared, and I looked refreshed and youthful. The treatment was quick, professional, and effective. I had a great experience at VCare Madhurawada—the staff were professional and friendly, and the clinic was clean, well-maintained, and equipped with the latest technology.
+            </p>
+            <div class="mb-[10px] ml-[4px] mt-auto flex w-full items-center justify-start gap-2">
+              <div class="flex h-11 w-11 items-center justify-center rounded-full bg-[#262F33] font-bold text-white">S</div>
+              <div class="flex flex-col items-start">
+                <p class="m-0 text-[11px] font-medium leading-[14px] text-[#292323]">Simhadri Rayithi</p>
+                <span class="text-[12px] leading-[12px] text-[#716565]">Madhurawada - Vizag | Verified Review</span>
+              </div>
+            </div>
+          </div>
         </div>
 
-        <a href="#" class="mx-auto mt-8 flex h-[44px] w-[240px] items-center justify-center gap-3 rounded-[6px] bg-[#062c65] px-[17px] py-[11px] no-underline transition-colors duration-200">
-          <p class="!m-0 !text-white">Book Free Consultation</p>
-          <span class="flex h-[20px] w-[20px] shrink-0 items-center justify-center overflow-hidden rounded-[4px] bg-[#b5d214]">
-            <img src="./src/images/leftarrw.svg" alt="" />
-          </span>
-        </a>
+        <!-- Review 3 -->
+        <div class="swiper-slide !h-auto">
+          <div class="flex min-h-[220px] w-full flex-col items-start gap-3 overflow-hidden rounded-[10px] border border-[#EBDADA] bg-[#d9cecc] p-[10px] shadow-sm">
+            <p class="readmore-text line-clamp-3 text-sm leading-6 text-gray-600">
+            Taken Botox 100 units . Gave best results on my skin. Happy about my treatment. Thanks to vcare
+            </p>
+            <div class="mb-[10px] ml-[4px] mt-auto flex w-full items-center justify-start gap-2">
+              <div class="flex h-11 w-11 items-center justify-center rounded-full bg-[#262F33] font-bold text-white">J</div>
+              <div class="flex flex-col items-start">
+                <p class="m-0 text-[11px] font-medium leading-[14px] text-[#292323]">Jayanthi G</p>
+                <span class="text-[12px] leading-[12px] text-[#716565]">Yelahanka - Karnataka | Verified Review</span>
+              </div>
+             
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 4 -->
+        <div class="swiper-slide !h-auto">
+          <div class="flex min-h-[220px] w-full flex-col items-start gap-3 overflow-hidden rounded-[10px] border border-[#EBDADA] bg-[#d9cecc] p-[10px] shadow-sm">
+            <p class="readmore-text line-clamp-3 text-sm leading-6 text-gray-600">
+             I got lip fillers for my lips at VCare Hair & Skin Clinic - LB Nagar and Iâ€™m really pleased with the results. My lips look naturally fuller and shaped just how I wanted. The doctor and staff were professional, friendly, and explained everything clearly, which made the whole experience comfortable. Highly recommend for anyone looking for natural-looking lip filler results!
+            </p>
+            <div class="mb-[10px] ml-[4px] mt-auto flex w-full items-center justify-start gap-2">
+              <div class="flex h-11 w-11 items-center justify-center rounded-full bg-[#262F33] font-bold text-white">S</div>
+              <div class="flex flex-col items-start">
+                <p class="m-0 text-[11px] font-medium leading-[14px] text-[#292323]">Suseela Prasanna</p>
+                <span class="text-[12px] leading-[12px] text-[#716565]"> Hyderabad, Telangana | Verified Review</span>
+              </div>
+            </div>
+          </div>
+        </div>
+         <!-- Review 5 -->
+        <div class="swiper-slide !h-auto">
+          <div class="flex min-h-[220px] w-full flex-col items-start gap-3 overflow-hidden rounded-[10px] border border-[#EBDADA] bg-[#d9cecc] p-[10px] shadow-sm">
+            <p class="readmore-text line-clamp-3 text-sm leading-6 text-gray-600">
+             Came for Botox and fillers treatment I am really happy about my results thank you v care for my results 
+
+            </p>
+            <div class="mb-[10px] ml-[4px] mt-auto flex w-full items-center justify-start gap-2">
+             <div class="flex h-11 w-11 items-center justify-center rounded-full bg-[#262F33] font-bold text-white">A</div>
+              <div class="flex flex-col items-start">
+                <p class="m-0 text-[11px] font-medium leading-[14px] text-[#292323]">arunrubith arunrubith</p>
+                <span class="text-[12px] leading-[12px] text-[#716565]"> Chennai, Tamil Nadu | Verified Review</span>
+              </div>
+            </div>
+          </div>
+        </div>
+         <!-- Review 6 -->
+        <div class="swiper-slide !h-auto">
+          <div class="flex min-h-[220px] w-full flex-col items-start gap-3 overflow-hidden rounded-[10px] border border-[#EBDADA] bg-[#d9cecc] p-[10px] shadow-sm">
+            <p class="readmore-text line-clamp-3 text-sm leading-6 text-gray-600">
+            I was looking out for botox, fillers and hyloboost treatments to give a makeover to my look, wanting a more clear, brighter and glass finish skin of my face , Vcare whitefield was right place and I am super happy to write this review, as they truly deserve more and I look more gorgeous now. Thank you Vcare whitefield , I love to highly recommend
+            </p>
+            <div class="mb-[10px] ml-[4px] mt-auto flex w-full items-center justify-start gap-2">
+              <div class="flex h-11 w-11 items-center justify-center rounded-full bg-[#262F33] font-bold text-white">M</div>
+              <div class="flex flex-col items-start">
+                <p class="m-0 text-[11px] font-medium leading-[14px] text-[#292323]">Mrinal Raj</p>
+                <span class="text-[12px] leading-[12px] text-[#716565]"> Bengaluru, Karnataka | Verified Review</span>
+              </div>
+            </div>
+          </div>
+        </div>
 
       </div>
-      <div class="mx-auto mt-8 flex max-w-[1184px] flex-col justify-between gap-5 rounded-lg border border-[#062C65] bg-[#051524] px-5 py-5 sm:px-6 lg:mt-10 lg:flex-row lg:items-center">
+    </div>
+
+    <!-- Swiper Navigation -->
+    <div class="mt-5 flex justify-center gap-3">
+      <button type="button"
+        class="hairFallPrev group flex h-9 w-9 items-center justify-center rounded-full border border-[#777] transition duration-300 hover:border-[#003B8B] hover:bg-[#003B8B] [&.swiper-button-disabled]:pointer-events-none [&.swiper-button-disabled]:opacity-40"
+        aria-label="Previous">
+        <img
+          src="data:image/svg+xml,%3csvg%20width='16'%20height='16'%20viewBox='0%200%2016%2016'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M15.0711%208.00002H0.928932M6.23223%2013.3033L0.928932%208.00002L6.23223%202.69672'%20stroke='%23636262'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3c/svg%3e"
+          alt=""
+          class="h-4 w-4 transition duration-300 group-hover:brightness-0 group-hover:invert"
+        />
+      </button>
+
+      <button type="button"
+        class="hairFallNext group flex h-9 w-9 items-center justify-center rounded-full border border-[#777] transition duration-300 hover:border-[#003B8B] hover:bg-[#003B8B] [&.swiper-button-disabled]:pointer-events-none [&.swiper-button-disabled]:opacity-40"
+        aria-label="Next">
+        <img
+          src="data:image/svg+xml,%3csvg%20width='16'%20height='16'%20viewBox='0%200%2016%2016'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M0.928932%208.00002H15.0711M9.76777%2013.3033L15.0711%208.00002L9.76777%202.69672'%20stroke='%23636262'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3c/svg%3e"
+          alt=""
+          class="h-4 w-4 transition duration-300 group-hover:brightness-0 group-hover:invert"
+        />
+      </button>
+    </div>
+
+    <a href="#" class="mx-auto mt-8 flex h-[44px] w-[240px] items-center justify-center gap-3 rounded-[6px] bg-[#062c65] px-[17px] py-[11px] no-underline transition-colors duration-200">
+      <p class="!m-0 !text-white">Book Free Consultation</p>
+      <span class="flex h-[20px] w-[20px] shrink-0 items-center justify-center overflow-hidden rounded-[4px] bg-[#b5d214]">
+        <img src="./src/images/leftarrw.svg" alt="" />
+      </span>
+    </a>
+
+  </div>
+
+  <!-- Bottom banner -->
+  <div class="mx-auto mt-8 flex max-w-[1184px] flex-col justify-between gap-5 rounded-lg border border-[#062C65] bg-[#051524] px-5 py-5 sm:px-6 lg:mt-10 lg:flex-row lg:items-center">
 
     <p class="flex gap-3 font-heading text-sm leading-6 !text-[#fff] sm:gap-4 sm:text-base lg:max-w-[620px]">
       <span class="mt-2.5 h-[7px] w-[7px] shrink-0 bg-[#737900]"></span>
-      <span class-="!text-white">
+      <span class="!text-white">
         Explore aesthetic injectables with expert guidance. Book your consultation and take a confident step towards refreshed, natural-looking results.
       </span>
     </p>
 
     <div class="flex w-full flex-col gap-3 sm:flex-row lg:w-auto lg:shrink-0">
 
-      <!-- Connect -->
-      <a
-        href="tel:+910000000000"
-        class="inline-flex min-h-[46px] w-full items-center justify-between gap-3 rounded-md bg-[#fff] px-4 py-3 text-sm font-medium text-[#062C65] shadow-md transition hover:brightness-95 sm:w-auto"
-      >
+      <a href="tel:+910000000000"
+        class="inline-flex min-h-[46px] w-full items-center justify-between gap-3 rounded-md bg-[#fff] px-4 py-3 text-sm font-medium text-[#062C65] shadow-md transition hover:brightness-95 sm:w-auto">
         Connect With Us
         <span class="flex h-5 w-5 shrink-0 items-center justify-center rounded bg-[#062C65]">
           <svg viewBox="0 0 24 24" class="h-3.5 w-3.5 fill-[#B5D214]" aria-hidden="true">
@@ -1200,11 +1217,8 @@
         </span>
       </a>
 
-      <!-- Book -->
-      <a
-        href="#book"
-        class="inline-flex min-h-[46px] w-full items-center justify-between gap-3 rounded-md bg-[#062C65] px-4 py-3 text-sm font-medium text-white shadow-md transition hover:bg-[#16395f] sm:w-auto"
-      >
+      <a href="#book"
+        class="inline-flex min-h-[46px] w-full items-center justify-between gap-3 rounded-md bg-[#062C65] px-4 py-3 text-sm font-medium text-white shadow-md transition hover:bg-[#16395f] sm:w-auto">
         Book Your Consultation
         <span class="flex h-5 w-5 shrink-0 items-center justify-center rounded bg-[#B5D214]">
           <svg viewBox="0 0 24 24" class="h-3.5 w-3.5 fill-none stroke-[#062C65]" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -1215,7 +1229,7 @@
 
     </div>
   </div>
-    </section>
+</section>
 
    <section class="max-w-[1640px] mx-auto px-6 lg:px-[85px] py-16 font-['Poppins',sans-serif]">
   <div class="grid lg:grid-cols-2 xl:grid-cols-[600px_minmax(0,772px)] gap-10 xl:gap-[63px] items-start">
@@ -1490,199 +1504,111 @@
 
   <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
 
-  <script>
-    document.addEventListener("DOMContentLoaded", function () {
 
-      // ------------------------------------
-      // INDIVIDUAL IMAGE SLIDERS
-      // ------------------------------------
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  new Swiper(".bannerSwiper", {
+    slidesPerView: 1,
+    loop: true,
+    speed: 800,
 
-      document.querySelectorAll(".inj-swiper").forEach(function (el) {
+    autoplay: {
+      delay: 3000,
+      disableOnInteraction: false,
+      pauseOnMouseEnter: true,
+    },
 
-        new Swiper(el, {
-          slidesPerView: 1,
-          spaceBetween: 0,
-          nested: true,
-          loop: false,
-          speed: 500,
-          watchOverflow: true,
+    navigation: {
+      nextEl: ".bannerNext",
+      prevEl: ".bannerPrev",
+    },
 
-          navigation: {
-            prevEl: el.querySelector(".inj-prev"),
-            nextEl: el.querySelector(".inj-next")
-          },
-
-          pagination: {
-            el: el.querySelector(".swiper-pagination"),
-            clickable: true
-          }
-        });
-
-      });
+    pagination: {
+      el: ".bannerPagination",
+      clickable: true,
+    },
+  });
+});
+</script>
 
 
-      // ------------------------------------
-      // INJECTABLES MAIN SLIDER
-      // ------------------------------------
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
 
-      const injectablesSwiper = new Swiper(".cards-swiper", {
-
-        slidesPerView: 1.1,
-        spaceBetween: 16,
-        speed: 600,
-
-        loop: false,
-        watchOverflow: true,
-        grabCursor: true,
-
-        navigation: {
-          prevEl: ".injectablesPrev",
-          nextEl: ".injectablesNext"
-        },
-
-        breakpoints: {
-          640: {
-            slidesPerView: 1.5,
-            spaceBetween: 20
-          },
-
-          768: {
-            slidesPerView: 2,
-            spaceBetween: 24
-          },
-
-          1024: {
-            slidesPerView: 3,
-            spaceBetween: 24
-          }
-        }
-
-      });
-
-
-      // ------------------------------------
-      // RESULTS MAIN SLIDER
-      // ------------------------------------
-
-      const resultsSwiper = new Swiper(".casesSwiper", {
-
+    // ------------------------------------
+    // INDIVIDUAL IMAGE SLIDERS
+    // ------------------------------------
+    document.querySelectorAll(".inj-swiper").forEach(function (el) {
+      new Swiper(el, {
         slidesPerView: 1,
-        spaceBetween: 16,
-        speed: 600,
-
+        spaceBetween: 0,
+        nested: true,
         loop: false,
+        speed: 500,
         watchOverflow: true,
-        grabCursor: true,
-
         navigation: {
-          prevEl: ".resultsPrev",
-          nextEl: ".resultsNext"
+          prevEl: el.querySelector(".inj-prev"),
+          nextEl: el.querySelector(".inj-next")
         },
-
-        breakpoints: {
-          640: {
-            slidesPerView: 1,
-            spaceBetween: 20
-          },
-
-          768: {
-            slidesPerView: 1,
-            spaceBetween: 20
-          },
-
-          1200: {
-            slidesPerView: 2,
-            spaceBetween: 24
-          }
+        pagination: {
+          el: el.querySelector(".swiper-pagination"),
+          clickable: true
         }
-
       });
+    });
 
 
-      // ------------------------------------
-      // MOBILE MENU
-      // ------------------------------------
-
-      const btn = document.getElementById("menu-btn");
-      const menu = document.getElementById("mobile-menu");
-      const iconOpen = document.getElementById("icon-open");
-      const iconClose = document.getElementById("icon-close");
-
-      if (btn && menu && iconOpen && iconClose) {
-
-        function setMenu(open) {
-
-          menu.classList.toggle("hidden", !open);
-          iconOpen.classList.toggle("hidden", open);
-          iconClose.classList.toggle("hidden", !open);
-
-          btn.setAttribute("aria-expanded", String(open));
-          btn.setAttribute(
-            "aria-label",
-            open ? "Close menu" : "Open menu"
-          );
-
-        }
-
-        btn.addEventListener("click", function () {
-          setMenu(menu.classList.contains("hidden"));
-        });
-
-        menu.querySelectorAll("a").forEach(function (link) {
-
-          link.addEventListener("click", function () {
-            setMenu(false);
-          });
-
-        });
-
-        document.addEventListener("keydown", function (event) {
-
-          if (event.key === "Escape") {
-            setMenu(false);
-          }
-
-        });
-
-        window.matchMedia("(min-width: 1280px)").addEventListener("change", function (event) {
-
-          if (event.matches) {
-            setMenu(false);
-          }
-
-        });
-
+    // ------------------------------------
+    // INJECTABLES MAIN SLIDER
+    // ------------------------------------
+    const injectablesSwiper = new Swiper(".cards-swiper", {
+      slidesPerView: 1.1,
+      spaceBetween: 16,
+      speed: 600,
+      loop: false,
+      watchOverflow: true,
+      grabCursor: true,
+      navigation: {
+        prevEl: ".injectablesPrev",
+        nextEl: ".injectablesNext"
+      },
+      breakpoints: {
+        640:  { slidesPerView: 1.5, spaceBetween: 20 },
+        768:  { slidesPerView: 2,   spaceBetween: 24 },
+        1024: { slidesPerView: 3,   spaceBetween: 24 }
       }
-
     });
-  </script>
 
-    <script>
-    const items = document.querySelectorAll('.acc-item');
 
-    function openItem(item) {
-      items.forEach(i => {
-        const isThis = i === item;
-        i.classList.toggle('is-open', isThis);
-        i.querySelector('.acc-btn').setAttribute('aria-expanded', isThis);
-      });
-    }
-
-    items.forEach(item => {
-      // Hover opens the item (mouse devices only)
-      item.addEventListener('mouseenter', () => {
-        if (window.matchMedia('(hover: hover)').matches) openItem(item);
-      });
-      // Click / tap / keyboard also opens it (works on mobile)
-      item.querySelector('.acc-btn').addEventListener('click', () => openItem(item));
+    // ------------------------------------
+    // RESULTS MAIN SLIDER
+    // ------------------------------------
+    const resultsSwiper = new Swiper(".casesSwiper", {
+      slidesPerView: 1,
+      spaceBetween: 16,
+      speed: 600,
+      loop: false,
+      watchOverflow: true,
+      grabCursor: true,
+      navigation: {
+        prevEl: ".resultsPrev",
+        nextEl: ".resultsNext"
+      },
+      breakpoints: {
+        640:  { slidesPerView: 1, spaceBetween: 20 },
+        768:  { slidesPerView: 1, spaceBetween: 20 },
+        1200: { slidesPerView: 2, spaceBetween: 24 }
+      }
     });
-  </script>
-  <script>
-  document.querySelectorAll(".swiper-section").forEach((section) => {
 
-    // Swiper
-    const swiperElement = section.querySelector(".hairFallSwiper");
-    if (swiperElement) {
+
+    // ------------------------------------
+    // GOOGLE REVIEWS SLIDER
+    // ------------------------------------
+    document.querySelectorAll(".swiper-section").forEach(function (section) {
+      const swiperElement = section.querySelector(".hairFallSwiper");
+      if (!swiperElement) return;
+
       new Swiper(swiperElement, {
         slidesPerView: 1,
         slidesPerGroup: 1,
@@ -1691,6 +1617,228 @@
         loop: false,
         grabCursor: true,
         watchOverflow: true,
+        navigation: {
+          nextEl: section.querySelector(".hairFallNext"),
+          prevEl: section.querySelector(".hairFallPrev")
+        },
+        breakpoints: {
+          0:    { slidesPerView: 1,   spaceBetween: 12 },
+          480:  { slidesPerView: 1.1, spaceBetween: 16 },
+          640:  { slidesPerView: 1.5, spaceBetween: 20 },
+          768:  { slidesPerView: 2,   spaceBetween: 20 },
+          1024: { slidesPerView: 2,   spaceBetween: 24 },
+          1280: { slidesPerView: 3,   spaceBetween: 24 }
+        }
+      });
+    });
+
+
+    // ------------------------------------
+    // REVIEWS READ MORE (MOBILE ONLY)
+    // ------------------------------------
+    const mobileQuery = window.matchMedia("(max-width: 767px)");
+
+    document.querySelectorAll(".swiper-section .readmore-text").forEach(function (text) {
+
+      const button = document.createElement("button");
+      button.type = "button";
+      button.textContent = "Read More";
+      button.className = "md:hidden text-sm font-semibold text-[#062C65] hover:underline";
+      text.after(button);
+
+      function updateButton() {
+        if (!mobileQuery.matches) {
+          button.style.display = "none";
+          return;
+        }
+        const isClamped = text.classList.contains("line-clamp-3");
+        const isCut = text.scrollHeight > text.clientHeight + 1;
+        button.style.display = (!isClamped || isCut) ? "" : "none";
+      }
+
+      button.addEventListener("click", function () {
+        const isClamped = text.classList.toggle("line-clamp-3");
+        button.textContent = isClamped ? "Read More" : "Read Less";
+        const swiperEl = text.closest(".swiper");
+        if (swiperEl && swiperEl.swiper) swiperEl.swiper.update();
+      });
+
+      updateButton();
+      window.addEventListener("resize", updateButton);
+      mobileQuery.addEventListener("change", updateButton);
+    });
+
+
+    // ------------------------------------
+    // INJECTABLES READ MORE (MOBILE ONLY, 3 LINES)
+    // ------------------------------------
+    const VISIBLE_LINES = 3;
+
+    document.querySelectorAll("#injectables .readmore-list").forEach(function (list) {
+
+      let expanded = false;
+
+      const button = document.createElement("button");
+      button.type = "button";
+      button.textContent = "Read More";
+      button.className = "mt-3 self-start text-sm font-semibold text-[#003B8B] hover:underline";
+      list.after(button);
+
+      function refresh() {
+        // Tablet / desktop: show everything, no button
+        if (!mobileQuery.matches) {
+          list.style.maxHeight = "";
+          list.style.overflow = "";
+          button.style.display = "none";
+          return;
+        }
+
+        const firstItem = list.querySelector("li");
+        const lineHeight = parseFloat(getComputedStyle(firstItem).lineHeight) || 20;
+        const collapsedHeight = Math.round(lineHeight * VISIBLE_LINES);
+
+        // Is there more text than 3 lines?
+        list.style.maxHeight = "none";
+        const fullHeight = list.scrollHeight;
+
+        if (fullHeight <= collapsedHeight + 1) {
+          list.style.maxHeight = "";
+          list.style.overflow = "";
+          button.style.display = "none";
+          return;
+        }
+
+        button.style.display = "";
+        list.style.overflow = "hidden";
+        list.style.transition = "max-height .3s ease";
+
+        if (expanded) {
+          list.style.maxHeight = fullHeight + "px";
+          button.textContent = "Read Less";
+        } else {
+          list.style.maxHeight = collapsedHeight + "px";
+          button.textContent = "Read More";
+        }
+      }
+
+      button.addEventListener("click", function () {
+        expanded = !expanded;
+        refresh();
+        // Update the main slider after the animation ends
+        setTimeout(function () { injectablesSwiper.update(); }, 320);
+      });
+
+      refresh();
+      window.addEventListener("resize", refresh);
+      window.addEventListener("load", refresh);
+      mobileQuery.addEventListener("change", refresh);
+    });
+
+
+    // ------------------------------------
+    // MOBILE MENU
+    // ------------------------------------
+    const btn = document.getElementById("menu-btn");
+    const menu = document.getElementById("mobile-menu");
+    const iconOpen = document.getElementById("icon-open");
+    const iconClose = document.getElementById("icon-close");
+
+    if (btn && menu && iconOpen && iconClose) {
+
+      function setMenu(open) {
+        menu.classList.toggle("hidden", !open);
+        iconOpen.classList.toggle("hidden", open);
+        iconClose.classList.toggle("hidden", !open);
+
+        btn.setAttribute("aria-expanded", String(open));
+        btn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+      }
+
+      btn.addEventListener("click", function () {
+        setMenu(menu.classList.contains("hidden"));
+      });
+
+      menu.querySelectorAll("a").forEach(function (link) {
+        link.addEventListener("click", function () {
+          setMenu(false);
+        });
+      });
+
+      document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape") setMenu(false);
+      });
+
+      window.matchMedia("(min-width: 1280px)").addEventListener("change", function (event) {
+        if (event.matches) setMenu(false);
+      });
+    }
+
+  });
+</script>
+
+    <script>
+  const items = document.querySelectorAll('.acc-item');
+  const accImage = document.getElementById('acc-image');
+
+  // Preload all images so switching is instant
+  items.forEach(i => { new Image().src = i.dataset.img; });
+
+  let swapId = 0;
+  function changeImage(src) {
+    if (accImage.getAttribute('src') === src) return;
+    const id = ++swapId;                       // ignore older clicks if user clicks fast
+
+    accImage.classList.add('is-changing');     // fade out
+    setTimeout(() => {
+      if (id !== swapId) return;
+      const loader = new Image();
+      loader.onload = () => {
+        if (id !== swapId) return;
+        accImage.src = src;                    // swap
+        requestAnimationFrame(() => accImage.classList.remove('is-changing')); // fade in
+      };
+      loader.src = src;
+    }, 400);
+  }
+
+  function openItem(item) {
+    if (item.classList.contains('is-open')) return;
+
+    items.forEach(i => {
+      const isThis = i === item;
+      i.classList.toggle('is-open', isThis);
+      i.querySelector('.acc-btn').setAttribute('aria-expanded', isThis);
+    });
+
+    changeImage(item.dataset.img);
+  }
+
+  items.forEach(item => {
+    // Hover (mouse devices only): delete this block if you want click only
+    item.addEventListener('mouseenter', () => {
+      if (window.matchMedia('(hover: hover)').matches) openItem(item);
+    });
+    // Click / tap / keyboard
+    item.querySelector('.acc-btn').addEventListener('click', () => openItem(item));
+  });
+</script>
+<script>
+  document.querySelectorAll(".swiper-sections").forEach((section) => {
+
+    // Swiper
+    const swiperElement = section.querySelector(".hairFallSwiper");
+    let swiper = null;
+
+    if (swiperElement) {
+      swiper = new Swiper(swiperElement, {
+        slidesPerView: 1,
+        slidesPerGroup: 1,
+        spaceBetween: 12,
+        speed: 600,
+        loop: false,
+        grabCursor: true,
+        watchOverflow: true,
+        autoHeight: false,
 
         navigation: {
           nextEl: section.querySelector(".hairFallNext"),
@@ -1698,40 +1846,30 @@
         },
 
         breakpoints: {
-          0: { slidesPerView: 1, spaceBetween: 12 },
-          480: { slidesPerView: 1.1, spaceBetween: 16 },
-          640: { slidesPerView: 1.5, spaceBetween: 20 },
-          768: { slidesPerView: 2, spaceBetween: 20 },
-          1024: { slidesPerView: 2, spaceBetween: 24 },
-          1280: { slidesPerView: 3, spaceBetween: 24 },
+          0:    { slidesPerView: 1,   spaceBetween: 12 },
+          480:  { slidesPerView: 1.1, spaceBetween: 16 },
+          640:  { slidesPerView: 1.5, spaceBetween: 20 },
+          768:  { slidesPerView: 2,   spaceBetween: 20 },
+          1024: { slidesPerView: 2,   spaceBetween: 24 },
+          1280: { slidesPerView: 3,   spaceBetween: 24 },
         },
       });
     }
 
     // Read More / Read Less
     section.querySelectorAll(".readmore-text").forEach((text) => {
-      const maxHeight = 60;
-
-      if (text.scrollHeight <= maxHeight) return;
-
-      text.style.maxHeight = maxHeight + "px";
-      text.style.overflow = "hidden";
-      text.style.transition = "max-height 0.3s ease";
+      // Only add the button if the text is actually clamped
+      if (text.scrollHeight <= text.clientHeight + 1) return;
 
       const button = document.createElement("button");
       button.type = "button";
       button.textContent = "Read More";
-      button.className =
-        "mt-2 text-sm font-semibold text-[#062C65] hover:underline";
+      button.className = "text-sm font-semibold text-[#062C65] hover:underline";
 
       button.addEventListener("click", () => {
-        const expanded = button.textContent === "Read Less";
-
-        text.style.maxHeight = expanded
-          ? maxHeight + "px"
-          : text.scrollHeight + "px";
-
-        button.textContent = expanded ? "Read More" : "Read Less";
+        const isClamped = text.classList.toggle("line-clamp-3");
+        button.textContent = isClamped ? "Read More" : "Read Less";
+        if (swiper) swiper.update();
       });
 
       text.after(button);
