@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/svg+xml" href="./src/images/favicon.svg" />
 
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
   <link rel="stylesheet" href="/src/index.css" />
@@ -30,7 +30,7 @@
       <nav class="hidden xl:block" aria-label="Main">
         <ul class="flex items-center gap-10 text-[15px]">
           <li><a href="#injectables" class="transition-colors hover:text-[#003B8B]">Injectables</a></li>
-          <li><a href="#results" class="transition-colors hover:text-[#003B8B]">Results</a></li>
+          <!-- <li><a href="#results" class="transition-colors hover:text-[#003B8B]">Results</a></li> -->
           <li><a href="#doctors" class="transition-colors hover:text-[#003B8B]">Our Doctors</a></li>
           <li><a href="#about" class="transition-colors hover:text-[#003B8B]">About VCare</a></li>
           <li><a href="#reviews" class="transition-colors hover:text-[#003B8B]">Reviews</a></li>
@@ -76,7 +76,7 @@
     <div id="mobile-menu" class="hidden border-t border-slate-100 bg-white px-4 pb-6 pt-2 sm:px-8 xl:hidden">
       <ul class="divide-y divide-slate-100 text-base">
         <li><a href="#injectables" class="block py-3">Injectables</a></li>
-        <li><a href="#results" class="block py-3">Results</a></li>
+        <!-- <li><a href="#results" class="block py-3">Results</a></li> -->
         <li><a href="#doctors" class="block py-3">Our Doctors</a></li>
         <li><a href="#about" class="block py-3">About VCare</a></li>
         <li><a href="#reviews" class="block py-3">Reviews</a></li>
@@ -110,11 +110,11 @@
         <picture>
           <source
             media="(max-width: 767px)"
-            srcset="./src/images/Injectablesbotoxbannermob.webp"
+            srcset="./src/images/injectable_Banner-mob-01.webp"
           />
 
           <img
-            src="./src/images/Injectablesbotoxbanner.webp"
+            src="./src/images/injectable Banner-desc-01.webp"
             alt="VCare banner"
             class="block h-auto w-full object-cover"
           />
@@ -126,32 +126,18 @@
         <picture>
           <source
             media="(max-width: 767px)"
-            srcset="./src/images/Injectablesbotoxbannermob.webp"
+            srcset="./src/images/injectable_Banner-mob-02.webp"
           />
 
           <img
-            src="./src/images/Injectablesbotoxbanner.webp"
+            src="./src/images/injectable Banner-desc-02.webp"
             alt="VCare banner"
             class="block h-auto w-full object-cover"
           />
         </picture>
       </div>
 
-      <!-- Banner 3 -->
-      <div class="swiper-slide">
-        <picture>
-          <source
-            media="(max-width: 767px)"
-            srcset="./src/images/Injectablesbotoxbannermob.webp"
-          />
-
-          <img
-            src="./src/images/Injectablesbotoxbanner.webp"
-            alt="VCare banner"
-            class="block h-auto w-full object-cover"
-          />
-        </picture>
-      </div>
+  
 
     </div>
 
@@ -345,6 +331,7 @@
             <h3 class="text-xl font-medium text-[#003B8B] !text-start">Skin Boosters</h3>
 
             <p class="text-sm leading-6 text-gray-600">Beyond hydration. The science of skin rejuvenation.</p>
+          
 
             <ul class="readmore-list mt-4 flex-1 space-y-3 text-[13px] leading-[1.55] text-slate-700">
               <li class="relative pl-4 before:absolute before:left-0 before:top-[7px] before:h-1.5 before:w-1.5 before:bg-[#B5D214]">
@@ -366,52 +353,7 @@
         </article>
 
 
-        <!-- SKIN BOOSTERS CARD 2 -->
-        <article class="swiper-slide !flex !h-auto flex-col rounded-lg bg-white p-3 shadow-sm">
-
-          <div class="inj-swiper swiper relative aspect-[491/334] w-full overflow-hidden rounded-md bg-[#f1e6e6]">
-            <div class="swiper-wrapper">
-              <div class="swiper-slide"><img src="https://placehold.co/491x334" alt="Skin Boosters" loading="lazy" class="h-full w-full object-cover" /></div>
-              <div class="swiper-slide"><img src="https://placehold.co/491x334" alt="Skin Boosters" loading="lazy" class="h-full w-full object-cover" /></div>
-              <div class="swiper-slide"><img src="https://placehold.co/491x334" alt="Skin Boosters" loading="lazy" class="h-full w-full object-cover" /></div>
-              <div class="swiper-slide"><img src="https://placehold.co/491x334" alt="Skin Boosters" loading="lazy" class="h-full w-full object-cover" /></div>
-            </div>
-
-            <button type="button" aria-label="Previous image"
-              class="inj-prev absolute left-2 top-1/2 z-10 grid h-6 w-6 -translate-y-1/2 place-items-center rounded-full border border-slate-500 bg-white/60 text-slate-700 transition hover:bg-white">
-              <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>
-            </button>
-            <button type="button" aria-label="Next image"
-              class="inj-next absolute right-2 top-1/2 z-10 grid h-6 w-6 -translate-y-1/2 place-items-center rounded-full border border-slate-500 bg-white/60 text-slate-700 transition hover:bg-white">
-              <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
-            </button>
-
-            <div class="swiper-pagination"></div>
-          </div>
-
-          <div class="flex flex-1 flex-col px-1 pt-5">
-            <h3 class="text-xl font-medium text-[#003B8B] !text-start">Skin Boosters</h3>
-
-            <p class="text-sm leading-6 text-gray-600">Beyond hydration. The science of skin rejuvenation.</p>
-
-            <ul class="readmore-list mt-4 flex-1 space-y-3 text-[13px] leading-[1.55] text-slate-700">
-              <li class="relative pl-4 before:absolute before:left-0 before:top-[7px] before:h-1.5 before:w-1.5 before:bg-[#B5D214]">
-                At VCare Hair &amp; Skin Clinics, skin booster treatments combine advanced injectable skin rejuvenation techniques to improve skin hydration, texture, and overall skin quality.
-              </li>
-              <li class="relative pl-4 before:absolute before:left-0 before:top-[7px] before:h-1.5 before:w-1.5 before:bg-[#B5D214]">
-                VCare's aesthetic doctors carefully evaluate your skin's hydration levels, texture, visible aging concerns, and individual needs before recommending a suitable skin booster formulation and treatment plan.
-              </li>
-              <li class="relative pl-4 before:absolute before:left-0 before:top-[7px] before:h-1.5 before:w-1.5 before:bg-[#B5D214]">
-                With an understanding of skin anatomy, precise injection techniques and personalised treatment protocols, our doctors focus on improving skin smoothness, elasticity and radiance while preserving your natural facial contours.
-              </li>
-            </ul>
-
-            <div class="mt-6 flex flex-col gap-3 sm:flex-row">
-              <a href="#book" class="flex flex-1 items-center justify-center gap-2 rounded-md bg-[#003B8B] px-3 py-3 text-xs text-white transition-colors hover:bg-[#062C65]">Book Your Consultation</a>
-              <a href="tel:+910000000000" class="flex flex-1 items-center justify-center gap-2 rounded-md border border-[#b9d84a] px-3 py-3 text-xs text-[#003B8B] transition-colors hover:bg-[#b9d84a]/10">Connect With Us</a>
-            </div>
-          </div>
-        </article>
+     
 
       </div>
     </div>
@@ -634,9 +576,9 @@
             <div class="aspect-[374/458] rounded-lg overflow-hidden bg-[#F0F0F0]">
               <img src="./src/images/Davda-Bansari.jpg" alt="Nivita Gir" class="w-full h-full object-cover object-bottom" loading="lazy" />
             </div>
-            <h4 class="mt-4 !text-start">Nivita Gir</h4>
-            <p class="mt-2 text-[15px] !text-[#7FA10F] font-['Inter',sans-serif]">Senior Aesthetic Practitioner</p>
-            <p class="mt-1.5 flex items-center gap-2 text-sm text-neutral-700 font-['Inter',sans-serif]"><svg viewBox="0 0 24 24" class="w-4 h-4 shrink-0 stroke-neutral-700 fill-none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/></svg>8+ Years of experience</p>
+            <h4 class="mt-4 !text-start">Davda Bansari</h4>
+            <p class="mt-2 text-[15px] !text-[#7FA10F] font-['Inter',sans-serif]">Dermatologist</p>
+                <p class="mt-1.5 flex items-center gap-2 text-sm text-neutral-700 font-['Inter',sans-serif]"><svg viewBox="0 0 24 24" class="w-4 h-4 shrink-0 stroke-neutral-700 fill-none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/></svg>MBBS, DDVL, IFAM</p>
           </div>
         </div>
 
@@ -645,9 +587,9 @@
             <div class="aspect-[374/458] rounded-lg overflow-hidden bg-[#F0F0F0]">
               <img src="./src/images/Mangipudi-Suma.jpg" alt="Nivita Gir" class="w-full h-full object-cover object-bottom" loading="lazy" />
             </div>
-            <h4 class="mt-4 !text-start">Nivita Gir</h4>
-            <p class="mt-2 text-[15px] !text-[#7FA10F] font-['Inter',sans-serif]">Senior Aesthetic Practitioner</p>
-            <p class="mt-1.5 flex items-center gap-2 text-sm text-neutral-700 font-['Inter',sans-serif]"><svg viewBox="0 0 24 24" class="w-4 h-4 shrink-0 stroke-neutral-700 fill-none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/></svg>8+ Years of experience</p>
+            <h4 class="mt-4 !text-start">Mangipudi Suma</h4>
+            <p class="mt-2 text-[15px] !text-[#7FA10F] font-['Inter',sans-serif]">Dermatologist</p>
+                <p class="mt-1.5 flex items-center gap-2 text-sm text-neutral-700 font-['Inter',sans-serif]"><svg viewBox="0 0 24 24" class="w-4 h-4 shrink-0 stroke-neutral-700 fill-none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/></svg>MBBS, MD DVL</p>
           </div>
         </div>
 
@@ -656,9 +598,9 @@
             <div class="aspect-[374/458] rounded-lg overflow-hidden bg-[#F0F0F0]">
               <img src="./src/images/Varsha-M-P.jpg" alt="Nivita Gir" class="w-full h-full object-cover object-bottom" loading="lazy" />
             </div>
-            <h4 class="mt-4 !text-start">Nivita Gir</h4>
-            <p class="mt-2 text-[15px] !text-[#7FA10F] font-['Inter',sans-serif]">Senior Aesthetic Practitioner</p>
-            <p class="mt-1.5 flex items-center gap-2 text-sm text-neutral-700 font-['Inter',sans-serif]"><svg viewBox="0 0 24 24" class="w-4 h-4 shrink-0 stroke-neutral-700 fill-none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/></svg>8+ Years of experience</p>
+            <h4 class="mt-4 !text-start">Varsha M P</h4>
+            <p class="mt-2 text-[15px] !text-[#7FA10F] font-['Inter',sans-serif]">Dermatologist</p>
+            <p class="mt-1.5 flex items-center gap-2 text-sm text-neutral-700 font-['Inter',sans-serif]"><svg viewBox="0 0 24 24" class="w-4 h-4 shrink-0 stroke-neutral-700 fill-none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/></svg>MBBS, MD DV</p>
           </div>
         </div>
 
@@ -667,22 +609,13 @@
             <div class="aspect-[374/458] rounded-lg overflow-hidden bg-[#F0F0F0]">
               <img src="./src/images/Vyjayanthi.jpg" alt="Nivita Gir" class="w-full h-full object-cover object-bottom" loading="lazy" />
             </div>
-            <h4 class="mt-4 !text-start">Nivita Gir</h4>
-            <p class="mt-2 text-[15px] !text-[#7FA10F] font-['Inter',sans-serif]">Senior Aesthetic Practitioner</p>
-            <p class="mt-1.5 flex items-center gap-2 text-sm text-neutral-700 font-['Inter',sans-serif]"><svg viewBox="0 0 24 24" class="w-4 h-4 shrink-0 stroke-neutral-700 fill-none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/></svg>8+ Years of experience</p>
+            <h4 class="mt-4 !text-start">Vyjayanthi</h4>
+            <p class="mt-2 text-[15px] !text-[#7FA10F] font-['Inter',sans-serif]">Dermatologist</p>
+            <p class="mt-1.5 flex items-center gap-2 text-sm text-neutral-700 font-['Inter',sans-serif]"><svg viewBox="0 0 24 24" class="w-4 h-4 shrink-0 stroke-neutral-700 fill-none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/></svg>MBBS, MD DV</p>
           </div>
         </div>
 
-        <div class="swiper-slide !h-auto">
-          <div class="group">
-            <div class="aspect-[374/458] rounded-lg overflow-hidden bg-[#F0F0F0]">
-              <img src="https://placehold.co/374x459" alt="Nivita Gir" class="w-full h-full object-cover object-bottom" loading="lazy" />
-            </div>
-            <h4 class="mt-4 !text-start">Nivita Gir</h4>
-            <p class="mt-2 text-[15px] !text-[#7FA10F] font-['Inter',sans-serif]">Senior Aesthetic Practitioner</p>
-            <p class="mt-1.5 flex items-center gap-2 text-sm text-neutral-700 font-['Inter',sans-serif]"><svg viewBox="0 0 24 24" class="w-4 h-4 shrink-0 stroke-neutral-700 fill-none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/></svg>8+ Years of experience</p>
-          </div>
-        </div>
+        
 
     </div>
   </div>
@@ -960,10 +893,10 @@
 </section>
 
   <section class="bg-[#E9F0C1]">
-  <div class="max-w-[1640px] mx-auto px-6 lg:px-14 py-12">
+  <div class="max-w-[1640px] mx-auto px-6 lg:px-14 py-20">
     <h2>Why choose VCare for facial injectables?</h2>
     <p class="text-center pt-2">Aesthetic Expertise. Clinical Precision. Personalised Care.</p>
-    <div class="grid lg:grid-cols-2 gap-10 lg:gap-24 items-start mt-26">
+    <div class="grid lg:grid-cols-2 gap-10 lg:gap-24 items-start mt-15">
 
       <!-- Accordion -->
       <div id="accordion">
@@ -1231,10 +1164,10 @@
   </div>
 </section>
 
-   <section class="max-w-[1640px] mx-auto px-6 lg:px-[85px] py-16 font-['Poppins',sans-serif]">
+   <!-- <section class="max-w-[1640px] mx-auto px-6 lg:px-[85px] py-16 font-['Poppins',sans-serif]">
   <div class="grid lg:grid-cols-2 xl:grid-cols-[600px_minmax(0,772px)] gap-10 xl:gap-[63px] items-start">
 
-    <!-- Left: text -->
+    
     <div class="mt-12 lg:sticky lg:top-10">
       <p class="!text-sm !text-[#7FA10F]">FAQs</p>
       <h2 class="mt-2 !text-start">
@@ -1242,14 +1175,14 @@
       </h2>
     </div>
 
-    <!-- Right: all FAQ groups in ONE column (pure Tailwind, no JS: radio + peer) -->
+   
     <div class="space-y-10">
 
-    <!-- Group: Botox Treatment -->
+   
     <div>
       <h3 class="!text-start mb-6">Botox Treatment</h3>
 
-      <!-- Item 1 -->
+     
       <div class="mb-2 bg-[#F0F0F0] border border-[#E3E3E3] rounded-lg">
         <input type="radio" name="faq-a" id="faq-a1" class="peer sr-only" checked />
         <label for="faq-a1"
@@ -1264,7 +1197,7 @@
         </div>
       </div>
 
-      <!-- Item 2 -->
+  
       <div class="mb-2 bg-[#F0F0F0] border border-[#E3E3E3] rounded-lg">
         <input type="radio" name="faq-a" id="faq-a2" class="peer sr-only" />
         <label for="faq-a2"
@@ -1279,7 +1212,7 @@
         </div>
       </div>
 
-      <!-- Item 3 -->
+  
       <div class="mb-2 bg-[#F0F0F0] border border-[#E3E3E3] rounded-lg">
         <input type="radio" name="faq-a" id="faq-a3" class="peer sr-only" />
         <label for="faq-a3"
@@ -1294,7 +1227,7 @@
         </div>
       </div>
 
-      <!-- Item 4 -->
+    
       <div class="mb-2 bg-[#F0F0F0] border border-[#E3E3E3] rounded-lg">
         <input type="radio" name="faq-a" id="faq-a4" class="peer sr-only" />
         <label for="faq-a4"
@@ -1309,7 +1242,7 @@
         </div>
       </div>
 
-      <!-- Item 5 -->
+     
       <div class="mb-2 bg-[#F0F0F0] border border-[#E3E3E3] rounded-lg">
         <input type="radio" name="faq-a" id="faq-a5" class="peer sr-only" />
         <label for="faq-a5"
@@ -1326,11 +1259,11 @@
 
     </div>
 
-    <!-- Group: Dermal Filler Treatment -->
+   
     <div>
       <h3 class="!text-start mb-6">Dermal Filler Treatment</h3>
 
-      <!-- Item 1 -->
+      
       <div class="mb-2 bg-[#F0F0F0] border border-[#E3E3E3] rounded-lg">
         <input type="radio" name="faq-b" id="faq-b1" class="peer sr-only" checked />
         <label for="faq-b1"
@@ -1345,7 +1278,7 @@
         </div>
       </div>
 
-      <!-- Item 2 -->
+  
       <div class="mb-2 bg-[#F0F0F0] border border-[#E3E3E3] rounded-lg">
         <input type="radio" name="faq-b" id="faq-b2" class="peer sr-only" />
         <label for="faq-b2"
@@ -1360,7 +1293,7 @@
         </div>
       </div>
 
-      <!-- Item 3 -->
+    
       <div class="mb-2 bg-[#F0F0F0] border border-[#E3E3E3] rounded-lg">
         <input type="radio" name="faq-b" id="faq-b3" class="peer sr-only" />
         <label for="faq-b3"
@@ -1375,7 +1308,7 @@
         </div>
       </div>
 
-      <!-- Item 4 -->
+  
       <div class="mb-2 bg-[#F0F0F0] border border-[#E3E3E3] rounded-lg">
         <input type="radio" name="faq-b" id="faq-b4" class="peer sr-only" />
         <label for="faq-b4"
@@ -1390,7 +1323,7 @@
         </div>
       </div>
 
-      <!-- Item 5 -->
+      
       <div class="mb-2 bg-[#F0F0F0] border border-[#E3E3E3] rounded-lg">
         <input type="radio" name="faq-b" id="faq-b5" class="peer sr-only" />
         <label for="faq-b5"
@@ -1407,11 +1340,11 @@
 
     </div>
 
-    <!-- Group: Skin Booster Treatment -->
+    
     <div>
       <h3 class="!text-start mb-6">Skin Booster Treatment</h3>
 
-      <!-- Item 1 -->
+      
       <div class="mb-2 bg-[#F0F0F0] border border-[#E3E3E3] rounded-lg">
         <input type="radio" name="faq-c" id="faq-c1" class="peer sr-only" checked />
         <label for="faq-c1"
@@ -1426,7 +1359,7 @@
         </div>
       </div>
 
-      <!-- Item 2 -->
+   
       <div class="mb-2 bg-[#F0F0F0] border border-[#E3E3E3] rounded-lg">
         <input type="radio" name="faq-c" id="faq-c2" class="peer sr-only" />
         <label for="faq-c2"
@@ -1441,7 +1374,7 @@
         </div>
       </div>
 
-      <!-- Item 3 -->
+     
       <div class="mb-2 bg-[#F0F0F0] border border-[#E3E3E3] rounded-lg">
         <input type="radio" name="faq-c" id="faq-c3" class="peer sr-only" />
         <label for="faq-c3"
@@ -1456,7 +1389,7 @@
         </div>
       </div>
 
-      <!-- Item 4 -->
+  
       <div class="mb-2 bg-[#F0F0F0] border border-[#E3E3E3] rounded-lg">
         <input type="radio" name="faq-c" id="faq-c4" class="peer sr-only" />
         <label for="faq-c4"
@@ -1471,7 +1404,7 @@
         </div>
       </div>
 
-      <!-- Item 5 -->
+    
       <div class="mb-2 bg-[#F0F0F0] border border-[#E3E3E3] rounded-lg">
         <input type="radio" name="faq-c" id="faq-c5" class="peer sr-only" />
         <label for="faq-c5"
@@ -1491,12 +1424,161 @@
     </div>
 
   </div>
+</section> -->
+
+
+<section id="faqs" class="bg-[#F8F6F1] py-10 md:py-18">
+  <div class="mx-auto w-full max-w-[1568px] px-5 md:px-6">
+    <h2 class=" text-center text-[24px] font-medium leading-[1.2] text-[#2A1710] sm:text-[28px] md:text-[36px]">
+      Frequently Asked Questions
+    </h2>
+
+    <div class="mx-auto flex w-full max-w-[737px] flex-col gap-[6px] mt-2">
+
+      <!-- AFT 2.0 Hair Transplantation -->
+      <h3 class="mb-2 mt-2 text-xl font-semibold text-[#2A1710]">
+        
+      </h3>
+
+      <details name="faq" class="group rounded-[10px] border border-[#F3DFDA] bg-[#F8F6F1]">
+        <summary class="flex cursor-pointer list-none items-center justify-between gap-4 px-3 py-[10px] [&amp;::-webkit-details-marker]:hidden">
+          <h5 class="!font-[17px] !font-bold">How do I know which injectable treatment is right for me?</h5>
+          <svg class="h-4 w-4 shrink-0 transition-transform duration-300 group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m6 9 6 6 6-6"></path>
+          </svg>
+        </summary>
+        <p class="px-3 pb-3">
+          At VCare, our experts assess your skin quality, facial anatomy, expressions and aesthetic goals to recommend a suitable injectable treatment.
+        </p>
+      </details>
+
+      <details name="faq" class="group rounded-[10px] border border-[#F3DFDA] bg-[#F8F6F1]">
+        <summary class="flex cursor-pointer list-none items-center justify-between gap-4 px-3 py-[10px] [&amp;::-webkit-details-marker]:hidden">
+          <h5 class="!font-[17px] !font-bold">Will injectables make my face look unnatural?</h5>
+          <svg class="h-4 w-4 shrink-0 transition-transform duration-300 group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m6 9 6 6 6-6"></path>
+          </svg>
+        </summary>
+        <p class="px-3 pb-3">
+          Injectable treatments can deliver subtle, natural-looking enhancements when appropriately planned. Personalised dosage, precise placement and facial assessment are important for achieving balanced results.
+        </p>
+      </details>
+
+      <details name="faq" class="group rounded-[10px] border border-[#F3DFDA] bg-[#F8F6F1]">
+        <summary class="flex cursor-pointer list-none items-center justify-between gap-4 px-3 py-[10px] [&amp;::-webkit-details-marker]:hidden">
+          <h5 class="!font-[17px] !font-bold">What is the right age to start injectable treatments?</h5>
+          <svg class="h-4 w-4 shrink-0 transition-transform duration-300 group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m6 9 6 6 6-6"></path>
+          </svg>
+        </summary>
+        <p class="px-3 pb-3">
+         There is no single ideal age to start injectables. Treatment suitability depends on your skin condition, facial changes, aesthetic concerns and medical assessment rather than age alone.
+        </p>
+      </details>
+
+      <details name="faq" class="group rounded-[10px] border border-[#F3DFDA] bg-[#F8F6F1]">
+        <summary class="flex cursor-pointer list-none items-center justify-between gap-4 px-3 py-[10px] [&amp;::-webkit-details-marker]:hidden">
+          <h5 class="!font-[17px] !font-bold">Can Skinvive give me a glass-skin look?</h5>
+          <svg class="h-4 w-4 shrink-0 transition-transform duration-300 group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m6 9 6 6 6-6"></path>
+          </svg>
+        </summary>
+        <p class="px-3 pb-3">
+         Skinvive uses injectable hyaluronic acid to improve skin hydration and smoothness. It can support a fresher, healthier-looking glow without changing your natural facial contours.
+        </p>
+      </details>
+      <details name="faq" class="group rounded-[10px] border border-[#F3DFDA] bg-[#F8F6F1]">
+  <summary
+    class="flex cursor-pointer list-none items-center justify-between gap-4 px-3 py-[10px] [&::-webkit-details-marker]:hidden">
+    <h5 class="!font-[17px] !font-bold">How soon can I see results after injectable treatments?</h5>
+    <svg class="h-4 w-4 shrink-0 transition-transform duration-300 group-open:rotate-180" viewBox="0 0 24 24"
+      fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m6 9 6 6 6-6"></path>
+    </svg>
+  </summary>
+
+  <div class="px-3 pb-3 space-y-2">
+    <p>
+      <strong>Botox:</strong> Visible improvements typically begin within 3–7 days, with full results around 10–14 days.
+    </p>
+
+    <p>
+      <strong>Fillers:</strong> Volume enhancement is usually visible immediately, with results settling over
+      approximately two weeks.
+    </p>
+
+    <p>
+      <strong>Skinvive:</strong> Skin quality improvements develop gradually over the following weeks.
+    </p>
+  </div>
+     </details>
+     <details name="faq" class="group rounded-[10px] border border-[#F3DFDA] bg-[#F8F6F1]">
+        <summary class="flex cursor-pointer list-none items-center justify-between gap-4 px-3 py-[10px] [&amp;::-webkit-details-marker]:hidden">
+          <h5 class="!font-[17px] !font-bold">Can I wear makeup after getting injectables?</h5>
+          <svg class="h-4 w-4 shrink-0 transition-transform duration-300 group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m6 9 6 6 6-6"></path>
+          </svg>
+        </summary>
+        <p class="px-3 pb-3">
+         It is generally advisable to avoid makeup immediately after treatment. Your doctor will guide you on when to resume makeup and your regular skincare routine.
+        </p>
+      </details>
+         <details name="faq" class="group rounded-[10px] border border-[#F3DFDA] bg-[#F8F6F1]">
+        <summary class="flex cursor-pointer list-none items-center justify-between gap-4 px-3 py-[10px] [&amp;::-webkit-details-marker]:hidden">
+          <h5 class="!font-[17px] !font-bold">Can I get Botox and Fillers at the same time?</h5>
+          <svg class="h-4 w-4 shrink-0 transition-transform duration-300 group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m6 9 6 6 6-6"></path>
+          </svg>
+        </summary>
+        <p class="px-3 pb-3">
+        Yes. Botox and Fillers can complement each other by addressing expression lines and facial volume loss. Your doctor will determine the appropriate combination and treatment plan.
+        </p>
+      </details>
+
+          <details name="faq" class="group rounded-[10px] border border-[#F3DFDA] bg-[#F8F6F1]">
+        <summary class="flex cursor-pointer list-none items-center justify-between gap-4 px-3 py-[10px] [&amp;::-webkit-details-marker]:hidden">
+          <h5 class="!font-[17px] !font-bold">What is the difference between Botox, Fillers and Skinvive?</h5>
+          <svg class="h-4 w-4 shrink-0 transition-transform duration-300 group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m6 9 6 6 6-6"></path>
+          </svg>
+        </summary>
+        <p class="px-3 pb-3">
+       Botox relaxes targeted facial muscles to soften expression lines. Fillers restore volume and enhance facial contours, while Skinvive improves skin hydration and smoothness without adding facial volume.
+        </p>
+      </details>
+
+       <details name="faq" class="group rounded-[10px] border border-[#F3DFDA] bg-[#F8F6F1]">
+        <summary class="flex cursor-pointer list-none items-center justify-between gap-4 px-3 py-[10px] [&amp;::-webkit-details-marker]:hidden">
+          <h5 class="!font-[17px] !font-bold">What are facial injectables, and how do they work?</h5>
+          <svg class="h-4 w-4 shrink-0 transition-transform duration-300 group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m6 9 6 6 6-6"></path>
+          </svg>
+        </summary>
+        <p class="px-3 pb-3">
+     Facial injectables are minimally invasive aesthetic treatments designed to soften wrinkles, restore facial volume, enhance facial features and improve skin quality, depending on the formulation used.
+        </p>
+      </details>
+
+      <details name="faq" class="group rounded-[10px] border border-[#F3DFDA] bg-[#F8F6F1]">
+        <summary class="flex cursor-pointer list-none items-center justify-between gap-4 px-3 py-[10px] [&amp;::-webkit-details-marker]:hidden">
+          <h5 class="!font-[17px] !font-bold">Can Fillers be reversed if I am unhappy with the results?</h5>
+          <svg class="h-4 w-4 shrink-0 transition-transform duration-300 group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m6 9 6 6 6-6"></path>
+          </svg>
+        </summary>
+        <p class="px-3 pb-3">
+     Yes, hyaluronic acid-based dermal fillers can generally be dissolved using an enzyme called hyaluronidase. However, not all fillers are reversible. Your doctor will assess the filler type and recommend a suitable corrective approach.
+
+        </p>
+      </details>
+
+    </div>
+  </div>
 </section>
 
-
-
-
-
+<div class="h-[73px] bg-[#0A2947]">
+    <h6 class="pt-6 text-center !text-[#ffff]">Copyrights © 2026 All Rights Reserved by VCare</h6>
+  </div>
 
   <!-- =====================================================
        SWIPER JS - INCLUDE ONLY ONCE
